@@ -1,0 +1,171 @@
+{
+ "fixed/0.1": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.48395730045385044,
+  "macro_f1_end_range": [
+   0.48395730045385044,
+   0.48395730045385044
+  ],
+  "human_labels": 400,
+  "test_missed_rescue_end": 1.0,
+  "stream_auto_error_rate": 0.7103461575547199,
+  "stream_auto_missed_rescue": 5.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "random/0.1": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.5290051622791889,
+  "macro_f1_end_range": [
+   0.5209260986972365,
+   0.5333730968324095
+  ],
+  "human_labels": 400,
+  "test_missed_rescue_end": 6.0,
+  "stream_auto_error_rate": 0.6781409700125348,
+  "stream_auto_missed_rescue": 7.666666666666667,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "uncertain/0.1": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.561787726920337,
+  "macro_f1_end_range": [
+   0.5540606630779162,
+   0.5671369219735163
+  ],
+  "human_labels": 400,
+  "test_missed_rescue_end": 6.0,
+  "stream_auto_error_rate": 0.6621347989586347,
+  "stream_auto_missed_rescue": 9.333333333333334,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "cold/0.1": {
+  "macro_f1_start": 0.0,
+  "macro_f1_end": 0.3477523201334675,
+  "macro_f1_end_range": [
+   0.2782101131396524,
+   0.3826153100606021
+  ],
+  "human_labels": 400,
+  "test_missed_rescue_end": 17.0,
+  "stream_auto_error_rate": 0.5142223507858451,
+  "stream_auto_missed_rescue": 142.33333333333334,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "fixed/0.2": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.48395730045385044,
+  "macro_f1_end_range": [
+   0.48395730045385044,
+   0.48395730045385044
+  ],
+  "human_labels": 800,
+  "test_missed_rescue_end": 1.0,
+  "stream_auto_error_rate": 0.686184712681278,
+  "stream_auto_missed_rescue": 4.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "random/0.2": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.5631618477852419,
+  "macro_f1_end_range": [
+   0.5604079790054545,
+   0.5678434370104982
+  ],
+  "human_labels": 800,
+  "test_missed_rescue_end": 10.666666666666666,
+  "stream_auto_error_rate": 0.6373350779631446,
+  "stream_auto_missed_rescue": 13.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "uncertain/0.2": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.6174612610145224,
+  "macro_f1_end_range": [
+   0.6166131433362199,
+   0.6189415028307184
+  ],
+  "human_labels": 800,
+  "test_missed_rescue_end": 11.333333333333334,
+  "stream_auto_error_rate": 0.5918656635045251,
+  "stream_auto_missed_rescue": 11.333333333333334,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "cold/0.2": {
+  "macro_f1_start": 0.0,
+  "macro_f1_end": 0.4927356981720941,
+  "macro_f1_end_range": [
+   0.4874545118190197,
+   0.502275372778261
+  ],
+  "human_labels": 800,
+  "test_missed_rescue_end": 8.666666666666666,
+  "stream_auto_error_rate": 0.4468433104350671,
+  "stream_auto_missed_rescue": 121.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "fixed/0.4": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.48395730045385044,
+  "macro_f1_end_range": [
+   0.48395730045385044,
+   0.48395730045385044
+  ],
+  "human_labels": 1600,
+  "test_missed_rescue_end": 1.0,
+  "stream_auto_error_rate": 0.6440702998080047,
+  "stream_auto_missed_rescue": 1.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "random/0.4": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.6324089685166049,
+  "macro_f1_end_range": [
+   0.6242400449481569,
+   0.645804213924563
+  ],
+  "human_labels": 1600,
+  "test_missed_rescue_end": 14.0,
+  "stream_auto_error_rate": 0.5799734160389898,
+  "stream_auto_missed_rescue": 15.666666666666666,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "uncertain/0.4": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.6880281428744938,
+  "macro_f1_end_range": [
+   0.6807161700651542,
+   0.7022609098537902
+  ],
+  "human_labels": 1600,
+  "test_missed_rescue_end": 15.0,
+  "stream_auto_error_rate": 0.4692069118298627,
+  "stream_auto_missed_rescue": 11.666666666666666,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "cold/0.4": {
+  "macro_f1_start": 0.0,
+  "macro_f1_end": 0.618890604097606,
+  "macro_f1_end_range": [
+   0.6131736462190575,
+   0.629113048824601
+  ],
+  "human_labels": 1600,
+  "test_missed_rescue_end": 9.666666666666666,
+  "stream_auto_error_rate": 0.3231428149460936,
+  "stream_auto_missed_rescue": 79.33333333333333,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "human_weight": 30
+}

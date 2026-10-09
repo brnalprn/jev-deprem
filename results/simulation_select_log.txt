@@ -1,0 +1,6 @@
+weight 1: mean validation macro-F1 over rounds 0.487, last round 0.546
+weight 3: mean validation macro-F1 over rounds 0.488, last round 0.552
+weight 10: mean validation macro-F1 over rounds 0.504, last round 0.576
+weight 30: mean validation macro-F1 over rounds 0.512, last round 0.586
+weight 100: mean validation macro-F1 over rounds 0.510, last round 0.564
+chosen weight: 30

@@ -1,0 +1,719 @@
+{
+  "tfidf_lr": {
+    "threshold_0.5": {
+      "macro_f1": 0.7527714194023205,
+      "rescue_recall": 0.9314472252448314,
+      "rescue_precision": 0.9058201058201059,
+      "missed_rescue_messages": 63,
+      "exact_match": 0.7391518737672583
+    },
+    "cost_based": {
+      "macro_f1": 0.7666292506360215,
+      "rescue_recall": 0.9902067464635473,
+      "rescue_precision": 0.7777777777777778,
+      "missed_rescue_messages": 9,
+      "exact_match": 0.7085798816568047
+    },
+    "coverage_60": {
+      "share_automatic_on_test": 0.6089743589743589,
+      "error_rate_automatic": 0.10850202429149798,
+      "error_rate_human_queue": 0.5762925598991173,
+      "missed_rescue_in_automatic": 3
+    },
+    "coverage_80": {
+      "share_automatic_on_test": 0.7810650887573964,
+      "error_rate_automatic": 0.16856060606060605,
+      "error_rate_human_queue": 0.7297297297297297,
+      "missed_rescue_in_automatic": 4
+    },
+    "coverage_90": {
+      "share_automatic_on_test": 0.8708086785009862,
+      "error_rate_automatic": 0.21347678369195924,
+      "error_rate_human_queue": 0.816793893129771,
+      "missed_rescue_in_automatic": 5
+    },
+    "coverage_100": {
+      "share_automatic_on_test": 0.9649901380670611,
+      "error_rate_automatic": 0.26571282575370464,
+      "error_rate_human_queue": 1.0,
+      "missed_rescue_in_automatic": 5
+    },
+    "overall_error_rate": 0.29142011834319526,
+    "n_rescue_messages": 919,
+    "mean_confidence": 0.608383326103833,
+    "rescue_cost_sensitivity": [
+      {
+        "r": 1,
+        "threshold": 0.5,
+        "missed": 63,
+        "false_alarms": 89,
+        "recall": 0.9314472252448314,
+        "precision": 0.9058201058201059
+      },
+      {
+        "r": 2,
+        "threshold": 0.3333333333333333,
+        "missed": 41,
+        "false_alarms": 125,
+        "recall": 0.955386289445049,
+        "precision": 0.8753738783649053
+      },
+      {
+        "r": 4,
+        "threshold": 0.2,
+        "missed": 23,
+        "false_alarms": 177,
+        "recall": 0.9749727965179543,
+        "precision": 0.8350419384902144
+      },
+      {
+        "r": 9,
+        "threshold": 0.1,
+        "missed": 9,
+        "false_alarms": 260,
+        "recall": 0.9902067464635473,
+        "precision": 0.7777777777777778
+      },
+      {
+        "r": 19,
+        "threshold": 0.05,
+        "missed": 5,
+        "false_alarms": 348,
+        "recall": 0.9945593035908596,
+        "precision": 0.7242472266244057
+      },
+      {
+        "r": 49,
+        "threshold": 0.02,
+        "missed": 1,
+        "false_alarms": 468,
+        "recall": 0.998911860718172,
+        "precision": 0.6623376623376623
+      }
+    ],
+    "rescue_cost_sensitivity_val": [
+      {
+        "r": 1,
+        "threshold": 0.5,
+        "missed": 57,
+        "false_alarms": 53,
+        "recall": 0.896551724137931,
+        "precision": 0.903107861060329
+      },
+      {
+        "r": 2,
+        "threshold": 0.3333333333333333,
+        "missed": 35,
+        "false_alarms": 81,
+        "recall": 0.9364791288566243,
+        "precision": 0.864321608040201
+      },
+      {
+        "r": 4,
+        "threshold": 0.2,
+        "missed": 22,
+        "false_alarms": 114,
+        "recall": 0.9600725952813067,
+        "precision": 0.8227060653188181
+      },
+      {
+        "r": 9,
+        "threshold": 0.1,
+        "missed": 14,
+        "false_alarms": 170,
+        "recall": 0.9745916515426497,
+        "precision": 0.7595473833097596
+      },
+      {
+        "r": 19,
+        "threshold": 0.05,
+        "missed": 7,
+        "false_alarms": 215,
+        "recall": 0.9872958257713249,
+        "precision": 0.7167325428194994
+      },
+      {
+        "r": 49,
+        "threshold": 0.02,
+        "missed": 3,
+        "false_alarms": 297,
+        "recall": 0.9945553539019963,
+        "precision": 0.6485207100591716
+      }
+    ],
+    "capacity_curve": [
+      {
+        "human_share_target": 0.0,
+        "human_share_test": 0.03500986193293887,
+        "auto_error_rate": 0.26571282575370464,
+        "auto_missed_rescue": 5
+      },
+      {
+        "human_share_target": 0.05,
+        "human_share_test": 0.07593688362919138,
+        "auto_error_rate": 0.24599786552828176,
+        "auto_missed_rescue": 5
+      },
+      {
+        "human_share_target": 0.1,
+        "human_share_test": 0.1291913214990138,
+        "auto_error_rate": 0.21347678369195924,
+        "auto_missed_rescue": 5
+      },
+      {
+        "human_share_target": 0.15,
+        "human_share_test": 0.16863905325443784,
+        "auto_error_rate": 0.19395017793594305,
+        "auto_missed_rescue": 5
+      },
+      {
+        "human_share_target": 0.2,
+        "human_share_test": 0.21893491124260356,
+        "auto_error_rate": 0.16856060606060605,
+        "auto_missed_rescue": 4
+      },
+      {
+        "human_share_target": 0.25,
+        "human_share_test": 0.2628205128205128,
+        "auto_error_rate": 0.1505016722408027,
+        "auto_missed_rescue": 4
+      },
+      {
+        "human_share_target": 0.3,
+        "human_share_test": 0.3067061143984221,
+        "auto_error_rate": 0.1379800853485064,
+        "auto_missed_rescue": 4
+      },
+      {
+        "human_share_target": 0.35,
+        "human_share_test": 0.34714003944773175,
+        "auto_error_rate": 0.11858006042296072,
+        "auto_missed_rescue": 4
+      },
+      {
+        "human_share_target": 0.4,
+        "human_share_test": 0.3910256410256411,
+        "auto_error_rate": 0.10850202429149798,
+        "auto_missed_rescue": 3
+      },
+      {
+        "human_share_target": 0.45,
+        "human_share_test": 0.4462524654832347,
+        "auto_error_rate": 0.08904719501335707,
+        "auto_missed_rescue": 1
+      },
+      {
+        "human_share_target": 0.5,
+        "human_share_test": 0.49309664694280075,
+        "auto_error_rate": 0.07295719844357977,
+        "auto_missed_rescue": 1
+      },
+      {
+        "human_share_target": 0.55,
+        "human_share_test": 0.5276134122287968,
+        "auto_error_rate": 0.06784968684759916,
+        "auto_missed_rescue": 0
+      },
+      {
+        "human_share_target": 0.6,
+        "human_share_test": 0.5714990138067061,
+        "auto_error_rate": 0.05983889528193326,
+        "auto_missed_rescue": 0
+      }
+    ],
+    "rescue_reach": {
+      "50": {
+        "priority": 463,
+        "arrival": 1012.795
+      },
+      "90": {
+        "priority": 894,
+        "arrival": 1826.08
+      },
+      "99": {
+        "priority": 1170,
+        "arrival": 2007.16
+      }
+    },
+    "errors": {
+      "per_label": {
+        "Enkaz Kaldirma": {
+          "f1": 0.871230253709909,
+          "false_alarms": 260,
+          "missed": 9,
+          "n": 919
+        },
+        "Bar\u0131nma": {
+          "f1": 0.9473684210526315,
+          "false_alarms": 27,
+          "missed": 24,
+          "n": 483
+        },
+        "Alakasiz": {
+          "f1": 0.5155038759689923,
+          "false_alarms": 6,
+          "missed": 244,
+          "n": 377
+        },
+        "Yemek": {
+          "f1": 0.898989898989899,
+          "false_alarms": 16,
+          "missed": 24,
+          "n": 202
+        },
+        "Isinma": {
+          "f1": 0.8081395348837209,
+          "false_alarms": 20,
+          "missed": 46,
+          "n": 185
+        },
+        "Giysi": {
+          "f1": 0.8270676691729323,
+          "false_alarms": 18,
+          "missed": 28,
+          "n": 138
+        },
+        "Arama Ekipmani": {
+          "f1": 0.6666666666666666,
+          "false_alarms": 28,
+          "missed": 50,
+          "n": 128
+        },
+        "Saglik": {
+          "f1": 0.7918781725888325,
+          "false_alarms": 15,
+          "missed": 26,
+          "n": 104
+        },
+        "Su": {
+          "f1": 0.7804878048780488,
+          "false_alarms": 8,
+          "missed": 19,
+          "n": 67
+        },
+        "Elektrik Kaynagi": {
+          "f1": 0.7184466019417476,
+          "false_alarms": 10,
+          "missed": 19,
+          "n": 56
+        },
+        "Lojistik": {
+          "f1": 0.6071428571428571,
+          "false_alarms": 1,
+          "missed": 21,
+          "n": 38
+        }
+      },
+      "top_swaps": {
+        "Alakasiz -> Enkaz Kaldirma": 187,
+        "Arama Ekipmani -> Enkaz Kaldirma": 14,
+        "Alakasiz -> Bar\u0131nma": 9,
+        "Bar\u0131nma -> Enkaz Kaldirma": 6,
+        "Isinma -> Enkaz Kaldirma": 5,
+        "Isinma -> Giysi": 4,
+        "Alakasiz -> Yemek": 4,
+        "Lojistik -> Enkaz Kaldirma": 3
+      },
+      "share_wrong": 0.29142011834319526,
+      "share_only_extra": 0.059664694280078895,
+      "share_only_missing": 0.09960552268244575,
+      "share_both": 0.13214990138067062
+    },
+    "annotator_agreement": {
+      "share_messages_split_vote": 0.3081854043392505,
+      "n_split_vote": 625,
+      "error_rate_unanimous": 0.21026372059871704,
+      "error_rate_split_vote": 0.4736,
+      "share_of_errors_on_split_vote": 0.5008460236886633
+    }
+  },
+  "berturk_own": {
+    "threshold_0.5": {
+      "macro_f1": 0.8525129006532187,
+      "rescue_recall": 0.9510337323177367,
+      "rescue_precision": 0.9278131634819533,
+      "missed_rescue_messages": 45,
+      "exact_match": 0.8348126232741617
+    },
+    "cost_based": {
+      "macro_f1": 0.8358761131169772,
+      "rescue_recall": 0.9836779107725789,
+      "rescue_precision": 0.8136813681368137,
+      "missed_rescue_messages": 15,
+      "exact_match": 0.7712031558185405
+    },
+    "coverage_60": {
+      "share_automatic_on_test": 0.6257396449704142,
+      "error_rate_automatic": 0.0677698975571316,
+      "error_rate_human_queue": 0.4980237154150198,
+      "missed_rescue_in_automatic": 1
+    },
+    "coverage_80": {
+      "share_automatic_on_test": 0.7933925049309665,
+      "error_rate_automatic": 0.10876320696084525,
+      "error_rate_human_queue": 0.6897374701670644,
+      "missed_rescue_in_automatic": 8
+    },
+    "coverage_90": {
+      "share_automatic_on_test": 0.888560157790927,
+      "error_rate_automatic": 0.16037735849056603,
+      "error_rate_human_queue": 0.7743362831858407,
+      "missed_rescue_in_automatic": 11
+    },
+    "coverage_100": {
+      "share_automatic_on_test": 0.9896449704142012,
+      "error_rate_automatic": 0.22172396611858494,
+      "error_rate_human_queue": 0.9047619047619048,
+      "missed_rescue_in_automatic": 11
+    },
+    "overall_error_rate": 0.22879684418145957,
+    "n_rescue_messages": 919,
+    "mean_confidence": 0.6184821476307829,
+    "rescue_cost_sensitivity": [
+      {
+        "r": 1,
+        "threshold": 0.5,
+        "missed": 45,
+        "false_alarms": 68,
+        "recall": 0.9510337323177367,
+        "precision": 0.9278131634819533
+      },
+      {
+        "r": 2,
+        "threshold": 0.3333333333333333,
+        "missed": 34,
+        "false_alarms": 89,
+        "recall": 0.9630032644178455,
+        "precision": 0.9086242299794661
+      },
+      {
+        "r": 4,
+        "threshold": 0.2,
+        "missed": 20,
+        "false_alarms": 131,
+        "recall": 0.9782372143634385,
+        "precision": 0.8728155339805825
+      },
+      {
+        "r": 9,
+        "threshold": 0.1,
+        "missed": 15,
+        "false_alarms": 207,
+        "recall": 0.9836779107725789,
+        "precision": 0.8136813681368137
+      },
+      {
+        "r": 19,
+        "threshold": 0.05,
+        "missed": 4,
+        "false_alarms": 373,
+        "recall": 0.9956474428726877,
+        "precision": 0.7104037267080745
+      },
+      {
+        "r": 49,
+        "threshold": 0.02,
+        "missed": 1,
+        "false_alarms": 962,
+        "recall": 0.998911860718172,
+        "precision": 0.48829787234042554
+      }
+    ],
+    "rescue_cost_sensitivity_val": [
+      {
+        "r": 1,
+        "threshold": 0.5,
+        "missed": 39,
+        "false_alarms": 43,
+        "recall": 0.9292196007259528,
+        "precision": 0.9225225225225225
+      },
+      {
+        "r": 2,
+        "threshold": 0.3333333333333333,
+        "missed": 30,
+        "false_alarms": 59,
+        "recall": 0.9455535390199638,
+        "precision": 0.8982758620689655
+      },
+      {
+        "r": 4,
+        "threshold": 0.2,
+        "missed": 23,
+        "false_alarms": 86,
+        "recall": 0.9582577132486388,
+        "precision": 0.8599348534201955
+      },
+      {
+        "r": 9,
+        "threshold": 0.1,
+        "missed": 10,
+        "false_alarms": 114,
+        "recall": 0.9818511796733213,
+        "precision": 0.8259541984732824
+      },
+      {
+        "r": 19,
+        "threshold": 0.05,
+        "missed": 3,
+        "false_alarms": 229,
+        "recall": 0.9945553539019963,
+        "precision": 0.7052767052767053
+      },
+      {
+        "r": 49,
+        "threshold": 0.02,
+        "missed": 0,
+        "false_alarms": 584,
+        "recall": 1.0,
+        "precision": 0.48546255506607927
+      }
+    ],
+    "capacity_curve": [
+      {
+        "human_share_target": 0.0,
+        "human_share_test": 0.010355029585798814,
+        "auto_error_rate": 0.22172396611858494,
+        "auto_missed_rescue": 11
+      },
+      {
+        "human_share_target": 0.05,
+        "human_share_test": 0.058678500986193316,
+        "auto_error_rate": 0.19119958093242537,
+        "auto_missed_rescue": 11
+      },
+      {
+        "human_share_target": 0.1,
+        "human_share_test": 0.11143984220907299,
+        "auto_error_rate": 0.16037735849056603,
+        "auto_missed_rescue": 11
+      },
+      {
+        "human_share_target": 0.15,
+        "human_share_test": 0.15088757396449703,
+        "auto_error_rate": 0.13530778164924506,
+        "auto_missed_rescue": 10
+      },
+      {
+        "human_share_target": 0.2,
+        "human_share_test": 0.20660749506903353,
+        "auto_error_rate": 0.10876320696084525,
+        "auto_missed_rescue": 8
+      },
+      {
+        "human_share_target": 0.25,
+        "human_share_test": 0.2544378698224852,
+        "auto_error_rate": 0.09457671957671958,
+        "auto_missed_rescue": 6
+      },
+      {
+        "human_share_target": 0.3,
+        "human_share_test": 0.2855029585798816,
+        "auto_error_rate": 0.08281573498964803,
+        "auto_missed_rescue": 2
+      },
+      {
+        "human_share_target": 0.35,
+        "human_share_test": 0.32396449704142016,
+        "auto_error_rate": 0.07658643326039387,
+        "auto_missed_rescue": 1
+      },
+      {
+        "human_share_target": 0.4,
+        "human_share_test": 0.37426035502958577,
+        "auto_error_rate": 0.0677698975571316,
+        "auto_missed_rescue": 1
+      },
+      {
+        "human_share_target": 0.45,
+        "human_share_test": 0.41765285996055224,
+        "auto_error_rate": 0.05927180355630821,
+        "auto_missed_rescue": 1
+      },
+      {
+        "human_share_target": 0.5,
+        "human_share_test": 0.4704142011834319,
+        "auto_error_rate": 0.054003724394785846,
+        "auto_missed_rescue": 1
+      },
+      {
+        "human_share_target": 0.55,
+        "human_share_test": 0.5453648915187377,
+        "auto_error_rate": 0.0455531453362256,
+        "auto_missed_rescue": 0
+      },
+      {
+        "human_share_target": 0.6,
+        "human_share_test": 0.5892504930966469,
+        "auto_error_rate": 0.04321728691476591,
+        "auto_missed_rescue": 0
+      }
+    ],
+    "rescue_reach": {
+      "50": {
+        "priority": 464,
+        "arrival": 1012.795
+      },
+      "90": {
+        "priority": 863,
+        "arrival": 1826.08
+      },
+      "99": {
+        "priority": 1198,
+        "arrival": 2007.16
+      }
+    },
+    "errors": {
+      "per_label": {
+        "Enkaz Kaldirma": {
+          "f1": 0.8906403940886699,
+          "false_alarms": 207,
+          "missed": 15,
+          "n": 919
+        },
+        "Bar\u0131nma": {
+          "f1": 0.9642492339121552,
+          "false_alarms": 24,
+          "missed": 11,
+          "n": 483
+        },
+        "Alakasiz": {
+          "f1": 0.7415730337078652,
+          "false_alarms": 15,
+          "missed": 146,
+          "n": 377
+        },
+        "Yemek": {
+          "f1": 0.9342723004694836,
+          "false_alarms": 25,
+          "missed": 3,
+          "n": 202
+        },
+        "Isinma": {
+          "f1": 0.8593350383631714,
+          "false_alarms": 38,
+          "missed": 17,
+          "n": 185
+        },
+        "Giysi": {
+          "f1": 0.8956228956228957,
+          "false_alarms": 26,
+          "missed": 5,
+          "n": 138
+        },
+        "Arama Ekipmani": {
+          "f1": 0.7443609022556391,
+          "false_alarms": 39,
+          "missed": 29,
+          "n": 128
+        },
+        "Saglik": {
+          "f1": 0.7933884297520661,
+          "false_alarms": 42,
+          "missed": 8,
+          "n": 104
+        },
+        "Su": {
+          "f1": 0.8296296296296296,
+          "false_alarms": 12,
+          "missed": 11,
+          "n": 67
+        },
+        "Elektrik Kaynagi": {
+          "f1": 0.7768595041322314,
+          "false_alarms": 18,
+          "missed": 9,
+          "n": 56
+        },
+        "Lojistik": {
+          "f1": 0.7647058823529411,
+          "false_alarms": 4,
+          "missed": 12,
+          "n": 38
+        }
+      },
+      "top_swaps": {
+        "Alakasiz -> Enkaz Kaldirma": 117,
+        "Enkaz Kaldirma -> Alakasiz": 10,
+        "Alakasiz -> Isinma": 7,
+        "Alakasiz -> Yemek": 7,
+        "Alakasiz -> Bar\u0131nma": 6,
+        "Alakasiz -> Giysi": 6,
+        "Arama Ekipmani -> Enkaz Kaldirma": 6,
+        "Alakasiz -> Saglik": 4
+      },
+      "share_wrong": 0.22879684418145957,
+      "share_only_extra": 0.10256410256410256,
+      "share_only_missing": 0.03895463510848126,
+      "share_both": 0.08727810650887574
+    },
+    "annotator_agreement": {
+      "share_messages_split_vote": 0.3081854043392505,
+      "n_split_vote": 625,
+      "error_rate_unanimous": 0.1518175338560228,
+      "error_rate_split_vote": 0.4016,
+      "share_of_errors_on_split_vote": 0.540948275862069
+    }
+  },
+  "rules": {
+    "macro_f1": 0.6757737204325206,
+    "rescue_recall": 0.780195865070729,
+    "rescue_precision": 0.79490022172949,
+    "missed_rescue_messages": 202,
+    "overall_error_rate": 0.47435897435897434,
+    "val_missed_rescue": {
+      "missed": 138,
+      "of": 551,
+      "no_stem": 68,
+      "equipment_only": 36
+    }
+  },
+  "near_duplicates": {
+    "threshold": 0.9,
+    "share_with_near_copy": 0.13766953478197463
+  },
+  "leakage": {
+    "threshold": 0.9,
+    "share_test_with_near_copy": 0.1217948717948718,
+    "n_clean": 1781,
+    "tfidf_lr": {
+      "macro_f1_all": 0.7527714194023205,
+      "macro_f1_clean": 0.7415948285296018,
+      "macro_f1_near_copies": 0.8281483615973838
+    },
+    "berturk_own": {
+      "macro_f1_all": 0.8525129006532187,
+      "macro_f1_clean": 0.8561767999897523,
+      "macro_f1_near_copies": 0.8316797844822452
+    },
+    "deprem_bert_2023": {
+      "macro_f1_all": 0.8593218652301949,
+      "macro_f1_clean": 0.8623762827173866,
+      "macro_f1_near_copies": 0.8306093023345114
+    },
+    "rules": {
+      "macro_f1_all": 0.6757737204325206,
+      "macro_f1_clean": 0.6726724688209259,
+      "macro_f1_near_copies": 0.6953434880661501
+    }
+  },
+  "masking": {
+    "n_messages": 10140,
+    "raw": {
+      "phone_like": 4899,
+      "link": 1288,
+      "handle": 5038
+    },
+    "clean": {
+      "phone_like": 373,
+      "link": 0,
+      "handle": 0
+    },
+    "app": {
+      "phone_like": 13,
+      "link": 0,
+      "handle": 0
+    }
+  },
+  "rescue_cost_ratio_in_app": 9.0
+}

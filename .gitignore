@@ -1,0 +1,32 @@
+# Python and editor caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw dataset (its licence is not stated; get it from the source, see README)
+data/
+
+# Runtime state of the app: corrections, incoming messages, dispatch store, LoRa log
+app/corrections.csv
+app/gelen_kutusu.csv
+app/gorevler.json
+app/lora_gonderilen.json
+
+# Generated models and large prediction files (rebuild with build_model.py and simulate.py preds)
+app/model_*.joblib
+results/sim_preds/
+*.npz
+logs/
+colab_results/
+results/colab_teacher_nothink_train.jsonl
+
+# Video and audio renders
+tanitim/*.mp4
+tanitim/video/*.wav
+tanitim/video/video_*.mp4
+
+# Word/PDF reports and competition documents (shared separately)
+tubitak/*.docx
+tubitak/*_onizleme.pdf
+tubitak/kaynak/
+tubitak/juri_hazirlik.md

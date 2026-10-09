@@ -1,0 +1,55 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4496.01it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-turkish-128k-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+epoch 1 step 20/645 loss 0.4460 2.4 min
+epoch 1 step 40/645 loss 0.3295 4.7 min
+epoch 1 step 60/645 loss 0.2873 6.8 min
+epoch 1 step 80/645 loss 0.1979 8.8 min
+epoch 1 step 100/645 loss 0.1666 10.9 min
+epoch 1 step 120/645 loss 0.1691 13.1 min
+epoch 1 step 140/645 loss 0.1243 15.2 min
+epoch 1 step 160/645 loss 0.1780 17.3 min
+epoch 1 step 180/645 loss 0.1157 19.6 min
+epoch 1 step 200/645 loss 0.1650 21.8 min
+epoch 1: validation macro-F1 0.575
+epoch 2 step 220/645 loss 0.1113 25.1 min
+epoch 2 step 240/645 loss 0.1019 27.3 min
+epoch 2 step 260/645 loss 0.0896 29.5 min
+epoch 2 step 280/645 loss 0.1216 31.6 min
+epoch 2 step 300/645 loss 0.0490 33.5 min
+epoch 2 step 320/645 loss 0.1003 35.5 min
+epoch 2 step 340/645 loss 0.0965 39.4 min
+epoch 2 step 360/645 loss 0.0668 43.6 min
+epoch 2 step 380/645 loss 0.0840 48.2 min
+epoch 2 step 400/645 loss 0.0774 52.5 min
+epoch 2 step 420/645 loss 0.0949 56.6 min
+epoch 2: validation macro-F1 0.822
+epoch 3 step 440/645 loss 0.0647 62.9 min
+epoch 3 step 460/645 loss 0.0915 67.0 min
+epoch 3 step 480/645 loss 0.0829 68.7 min
+epoch 3 step 500/645 loss 0.0741 70.6 min
+epoch 3 step 520/645 loss 0.0736 72.5 min
+epoch 3 step 540/645 loss 0.0493 74.6 min
+epoch 3 step 560/645 loss 0.0469 76.1 min
+epoch 3 step 580/645 loss 0.0724 77.7 min
+epoch 3 step 600/645 loss 0.0546 80.0 min
+epoch 3 step 620/645 loss 0.0555 82.4 min
+epoch 3 step 640/645 loss 0.0546 84.7 min
+epoch 3: validation macro-F1 0.844
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.59s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.59s/it]
+done: best epoch 3, val macro-F1 0.844, 58 ms/msg, model in C:\Users\alprn\jev-deprem-models\berturk_deprem

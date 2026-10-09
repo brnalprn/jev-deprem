@@ -1,0 +1,12 @@
+uncertain_0.1_3 saved, final macro-F1 0.561
+uncertain_0.1_4 saved, final macro-F1 0.545
+uncertain_0.1_5 saved, final macro-F1 0.574
+uncertain_0.1_6 saved, final macro-F1 0.544
+uncertain_0.1_7 saved, final macro-F1 0.543
+uncertain_0.1_8 saved, final macro-F1 0.582
+uncertain_0.1_9 saved, final macro-F1 0.552
+cold30_0.1_0 saved, final macro-F1 0.306
+cold30_0.1_2 saved, final macro-F1 0.322
+cold30_0.2_1 saved, final macro-F1 0.536
+cold30_0.4_0 saved, final macro-F1 0.661
+cold30_0.4_2 saved, final macro-F1 0.65

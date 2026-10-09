@@ -1,0 +1,74 @@
+{
+ "note": "The messages are a sample of what was shared after the 6 February 2023 earthquakes (tens of millions of posts), labelled by volunteers. Here they are read for the delays that the senders write down: \"4 gündür enkaz altında\", \"ekip gelmedi\", \"çalışmayı bırakmışlar\". Near-copies (the same request shared again) count once. The figures describe what was written, not what happened: a sender may round up, and a place nobody wrote from does not appear (see check_silence.py).",
+ "messages": 10140,
+ "requests": 9265,
+ "rescue_messages": 4682,
+ "rescue_requests": 4232,
+ "labelled_after_quake_days": {
+  "min": 6.811891678240741,
+  "median": 7.467147696759259,
+  "max": 8.558978055555556
+ },
+ "day_stamps": {
+  "n": 287,
+  "by_day": {
+   "6": 3,
+   "7": 2,
+   "8": 1,
+   "9": 6,
+   "10": 229,
+   "11": 5,
+   "12": 39,
+   "13": 2
+  },
+  "share_10_feb": 0.7979094076655052
+ },
+ "waited": {
+  "n": 220,
+  "share": 0.05198487712665406,
+  "median_hours": 100.0,
+  "q1_hours": 96.0,
+  "q3_hours": 120.0,
+  "max_hours": 120.0,
+  "share_72h_or_more": 0.8772727272727273,
+  "stated_in_days": 0.759090909090909
+ },
+ "team": {
+  "gelmedi": 230,
+  "yarida": 92,
+  "yetersiz": 100
+ },
+ "team_share": {
+  "gelmedi": 0.05434782608695652,
+  "yarida": 0.021739130434782608,
+  "yetersiz": 0.023629489603024575
+ },
+ "life_signs": {
+  "n": 1535,
+  "share": 0.3627126654064272
+ },
+ "check": {
+  "reader": "one AI session (Claude), not a human",
+  "seed": 2030,
+  "n_per_cue": 40,
+  "wrong": {
+   "waited": 0,
+   "gelmedi": 0,
+   "yarida": 1,
+   "yetersiz": 0,
+   "alive": 0
+  },
+  "borderline": {
+   "waited": 0,
+   "gelmedi": 3,
+   "yarida": 1,
+   "yetersiz": 0,
+   "alive": 1
+  },
+  "wrong_example": "'İlk gün ekip gitmiş' (the team went, it did not leave) was read as 'yarida'"
+ },
+ "label_share": {
+  "rescue": 0.46173570019723864,
+  "rescue_and_equipment": 0.0378698224852071
+ }
+}

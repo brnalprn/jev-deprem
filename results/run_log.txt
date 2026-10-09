@@ -1,0 +1,198 @@
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 541.93it/s]
+  [noul_en] 94/1100 sequences | 0.6k tok/s | ETA 2m01s     [noul_en] 181/1100 sequences | 0.7k tok/s | ETA 1m48s     [noul_en] 262/1100 sequences | 0.8k tok/s | ETA 1m36s     [noul_en] 340/1100 sequences | 0.8k tok/s | ETA 1m27s     [noul_en] 414/1100 sequences | 0.8k tok/s | ETA 1m18s     [noul_en] 485/1100 sequences | 0.8k tok/s | ETA 1m10s     [noul_en] 554/1100 sequences | 0.9k tok/s | ETA 1m03s     [noul_en] 621/1100 sequences | 0.9k tok/s | ETA 0m55s     [noul_en] 687/1100 sequences | 0.9k tok/s | ETA 0m48s     [noul_en] 751/1100 sequences | 0.9k tok/s | ETA 0m41s     [noul_en] 814/1100 sequences | 0.9k tok/s | ETA 0m34s     [noul_en] 875/1100 sequences | 0.9k tok/s | ETA 0m27s     [noul_en] 934/1100 sequences | 0.9k tok/s | ETA 0m20s     [noul_en] 992/1100 sequences | 0.9k tok/s | ETA 0m13s     [noul_en] 1047/1100 sequences | 0.9k tok/s | ETA 0m06s     [noul_en] 1095/1100 sequences | 0.9k tok/s | ETA 0m00s     [noul_en] 1100/1100 sequences | 0.9k tok/s | ETA 0m00s     [noul_en] 1100 sequences in 141s (0.9k tok/s)                    
+noul_en: val macro-AUROC 0.662, mean P(yes) 0.528
+  [choice_en] 106/1100 sequences | 0.9k tok/s | ETA 1m14s     [choice_en] 202/1100 sequences | 0.9k tok/s | ETA 1m13s     [choice_en] 292/1100 sequences | 0.9k tok/s | ETA 1m09s     [choice_en] 377/1100 sequences | 0.9k tok/s | ETA 1m03s     [choice_en] 457/1100 sequences | 0.9k tok/s | ETA 0m58s     [choice_en] 534/1100 sequences | 0.9k tok/s | ETA 0m53s     [choice_en] 608/1100 sequences | 0.9k tok/s | ETA 0m47s     [choice_en] 680/1100 sequences | 0.9k tok/s | ETA 0m41s     [choice_en] 750/1100 sequences | 0.9k tok/s | ETA 0m35s     [choice_en] 818/1100 sequences | 0.9k tok/s | ETA 0m29s     [choice_en] 884/1100 sequences | 0.9k tok/s | ETA 0m23s     [choice_en] 948/1100 sequences | 0.9k tok/s | ETA 0m16s     [choice_en] 1010/1100 sequences | 0.9k tok/s | ETA 0m09s     [choice_en] 1068/1100 sequences | 0.9k tok/s | ETA 0m03s     [choice_en] 1100/1100 sequences | 0.9k tok/s | ETA 0m00s     [choice_en] 1100 sequences in 125s (0.9k tok/s)                    
+choice_en: val macro-AUROC 0.603, mean P(yes) 0.453
+  [noul_tr] 86/1100 sequences | 0.9k tok/s | ETA 1m34s     [noul_tr] 165/1100 sequences | 0.9k tok/s | ETA 1m35s     [noul_tr] 240/1100 sequences | 0.9k tok/s | ETA 1m30s     [noul_tr] 312/1100 sequences | 0.9k tok/s | ETA 1m24s     [noul_tr] 381/1100 sequences | 0.9k tok/s | ETA 1m19s     [noul_tr] 448/1100 sequences | 0.9k tok/s | ETA 1m13s     [noul_tr] 513/1100 sequences | 0.9k tok/s | ETA 1m07s     [noul_tr] 576/1100 sequences | 0.9k tok/s | ETA 1m01s     [noul_tr] 638/1100 sequences | 0.9k tok/s | ETA 0m54s     [noul_tr] 698/1100 sequences | 0.9k tok/s | ETA 0m48s     [noul_tr] 757/1100 sequences | 0.9k tok/s | ETA 0m41s     [noul_tr] 815/1100 sequences | 0.9k tok/s | ETA 0m35s     [noul_tr] 872/1100 sequences | 0.9k tok/s | ETA 0m28s     [noul_tr] 927/1100 sequences | 0.9k tok/s | ETA 0m22s     [noul_tr] 981/1100 sequences | 0.9k tok/s | ETA 0m15s     [noul_tr] 1033/1100 sequences | 0.9k tok/s | ETA 0m08s     [noul_tr] 1081/1100 sequences | 0.9k tok/s | ETA 0m02s     [noul_tr] 1100/1100 sequences | 0.9k tok/s | ETA 0m00s     [noul_tr] 1100 sequences in 148s (0.9k tok/s)                    
+noul_tr: val macro-AUROC 0.661, mean P(yes) 0.739
+  [choice_tr] 93/1100 sequences | 0.9k tok/s | ETA 1m27s     [choice_tr] 179/1100 sequences | 0.9k tok/s | ETA 1m26s     [choice_tr] 260/1100 sequences | 0.9k tok/s | ETA 1m21s     [choice_tr] 337/1100 sequences | 0.9k tok/s | ETA 1m16s     [choice_tr] 411/1100 sequences | 0.9k tok/s | ETA 1m10s     [choice_tr] 482/1100 sequences | 0.9k tok/s | ETA 1m04s     [choice_tr] 551/1100 sequences | 0.9k tok/s | ETA 0m58s     [choice_tr] 618/1100 sequences | 0.9k tok/s | ETA 0m52s     [choice_tr] 683/1100 sequences | 0.9k tok/s | ETA 0m46s     [choice_tr] 747/1100 sequences | 0.9k tok/s | ETA 0m39s     [choice_tr] 809/1100 sequences | 0.9k tok/s | ETA 0m33s     [choice_tr] 870/1100 sequences | 0.9k tok/s | ETA 0m26s     [choice_tr] 928/1100 sequences | 0.9k tok/s | ETA 0m20s     [choice_tr] 985/1100 sequences | 0.9k tok/s | ETA 0m13s     [choice_tr] 1039/1100 sequences | 0.9k tok/s | ETA 0m07s     [choice_tr] 1089/1100 sequences | 0.9k tok/s | ETA 0m01s     [choice_tr] 1100/1100 sequences | 0.9k tok/s | ETA 0m00s     [choice_tr] 1100 sequences in 137s (0.9k tok/s)                    
+choice_tr: val macro-AUROC 0.417, mean P(yes) 0.505
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1099.47it/s]
+  [test] 112/3300 sequences | 1.0k tok/s | ETA 3m42s     [test] 217/3300 sequences | 1.0k tok/s | ETA 3m47s     [test] 316/3300 sequences | 1.0k tok/s | ETA 3m45s     [test] 412/3300 sequences | 1.0k tok/s | ETA 3m43s     [test] 506/3300 sequences | 1.0k tok/s | ETA 3m40s     [test] 598/3300 sequences | 1.0k tok/s | ETA 3m36s     [test] 688/3300 sequences | 1.0k tok/s | ETA 3m31s     [test] 776/3300 sequences | 1.0k tok/s | ETA 3m27s     [test] 862/3300 sequences | 1.0k tok/s | ETA 3m22s     [test] 946/3300 sequences | 1.0k tok/s | ETA 3m18s     [test] 1028/3300 sequences | 1.0k tok/s | ETA 3m14s     [test] 1109/3300 sequences | 1.0k tok/s | ETA 3m10s     [test] 1188/3300 sequences | 1.0k tok/s | ETA 3m06s     [test] 1266/3300 sequences | 1.0k tok/s | ETA 3m01s     [test] 1342/3300 sequences | 1.0k tok/s | ETA 2m56s     [test] 1417/3300 sequences | 1.0k tok/s | ETA 2m51s     [test] 1491/3300 sequences | 1.0k tok/s | ETA 2m46s     [test] 1564/3300 sequences | 1.0k tok/s | ETA 2m42s     [test] 1636/3300 sequences | 1.0k tok/s | ETA 2m37s     [test] 1707/3300 sequences | 1.0k tok/s | ETA 2m32s     [test] 1777/3300 sequences | 1.0k tok/s | ETA 2m26s     [test] 1847/3300 sequences | 1.0k tok/s | ETA 2m21s     [test] 1916/3300 sequences | 1.0k tok/s | ETA 2m15s     [test] 1984/3300 sequences | 1.0k tok/s | ETA 2m10s     [test] 2051/3300 sequences | 1.0k tok/s | ETA 2m04s     [test] 2118/3300 sequences | 1.0k tok/s | ETA 1m58s     [test] 2184/3300 sequences | 1.0k tok/s | ETA 1m53s     [test] 2249/3300 sequences | 1.0k tok/s | ETA 1m47s     [test] 2314/3300 sequences | 1.0k tok/s | ETA 1m41s     [test] 2378/3300 sequences | 1.0k tok/s | ETA 1m35s     [test] 2442/3300 sequences | 1.0k tok/s | ETA 1m29s     [test] 2505/3300 sequences | 1.0k tok/s | ETA 1m23s     [test] 2568/3300 sequences | 1.0k tok/s | ETA 1m17s     [test] 2630/3300 sequences | 1.0k tok/s | ETA 1m11s     [test] 2691/3300 sequences | 1.0k tok/s | ETA 1m06s     [test] 2752/3300 sequences | 1.0k tok/s | ETA 0m59s     [test] 2812/3300 sequences | 1.0k tok/s | ETA 0m53s     [test] 2871/3300 sequences | 1.0k tok/s | ETA 0m47s     [test] 2929/3300 sequences | 1.0k tok/s | ETA 0m41s     [test] 2987/3300 sequences | 1.0k tok/s | ETA 0m35s     [test] 3044/3300 sequences | 1.0k tok/s | ETA 0m28s     [test] 3100/3300 sequences | 1.0k tok/s | ETA 0m22s     [test] 3154/3300 sequences | 1.0k tok/s | ETA 0m16s     [test] 3206/3300 sequences | 0.9k tok/s | ETA 0m11s     [test] 3256/3300 sequences | 0.9k tok/s | ETA 0m05s     [test] 3300/3300 sequences | 0.9k tok/s | ETA 0m00s     [test] 3300 sequences in 395s (0.9k tok/s)                    
+laya noul_en on test_small: 1486 ms/msg single, 1321 ms/msg batched
+[llm_qwen3-8b_nothink] 4/150 50.0s out=131 problems=[]
+[llm_qwen3-8b_nothink] 5/150 28.5s out=131 problems=[]
+[llm_qwen3-8b_nothink] 6/150 25.9s out=131 problems=[]
+[llm_qwen3-8b_nothink] 7/150 26.7s out=133 problems=[]
+[llm_qwen3-8b_nothink] 8/150 26.4s out=131 problems=[]
+[llm_qwen3-8b_nothink] 9/150 29.6s out=134 problems=[]
+[llm_qwen3-8b_nothink] 10/150 26.7s out=131 problems=[]
+[llm_qwen3-8b_nothink] 11/150 15.0s out=53 problems=['missing_label']
+[llm_qwen3-8b_nothink] 12/150 23.7s out=131 problems=[]
+[llm_qwen3-8b_nothink] 13/150 24.4s out=133 problems=[]
+[llm_qwen3-8b_nothink] 14/150 25.3s out=131 problems=[]
+[llm_qwen3-8b_nothink] 15/150 26.5s out=134 problems=[]
+[llm_qwen3-8b_nothink] 16/150 25.9s out=131 problems=[]
+[llm_qwen3-8b_nothink] 17/150 27.5s out=131 problems=[]
+[llm_qwen3-8b_nothink] 18/150 24.5s out=131 problems=[]
+[llm_qwen3-8b_nothink] 19/150 25.3s out=131 problems=[]
+[llm_qwen3-8b_nothink] 20/150 26.5s out=133 problems=[]
+[llm_qwen3-8b_nothink] 21/150 24.1s out=131 problems=[]
+[llm_qwen3-8b_nothink] 22/150 26.1s out=131 problems=[]
+[llm_qwen3-8b_nothink] 23/150 25.4s out=131 problems=[]
+[llm_qwen3-8b_nothink] 24/150 27.2s out=133 problems=[]
+[llm_qwen3-8b_nothink] 25/150 26.7s out=136 problems=[]
+[llm_qwen3-8b_nothink] 26/150 28.1s out=131 problems=[]
+[llm_qwen3-8b_nothink] 27/150 26.7s out=136 problems=[]
+[llm_qwen3-8b_nothink] 28/150 25.6s out=131 problems=[]
+[llm_qwen3-8b_nothink] 29/150 26.3s out=131 problems=[]
+[llm_qwen3-8b_nothink] 30/150 28.7s out=133 problems=[]
+[llm_qwen3-8b_nothink] 31/150 28.7s out=131 problems=[]
+[llm_qwen3-8b_nothink] 32/150 34.8s out=133 problems=[]
+[llm_qwen3-8b_nothink] 33/150 25.1s out=131 problems=[]
+[llm_qwen3-8b_nothink] 34/150 30.7s out=131 problems=[]
+[llm_qwen3-8b_nothink] 35/150 28.8s out=133 problems=[]
+[llm_qwen3-8b_nothink] 36/150 16.0s out=45 problems=['missing_label']
+[llm_qwen3-8b_nothink] 37/150 37.7s out=133 problems=[]
+[llm_qwen3-8b_nothink] 38/150 37.4s out=131 problems=[]
+[llm_qwen3-8b_nothink] 39/150 30.5s out=132 problems=[]
+[llm_qwen3-8b_nothink] 40/150 34.4s out=133 problems=[]
+[llm_qwen3-8b_nothink] 41/150 32.9s out=137 problems=[]
+[llm_qwen3-8b_nothink] 42/150 34.5s out=131 problems=[]
+[llm_qwen3-8b_nothink] 43/150 28.3s out=131 problems=[]
+[llm_qwen3-8b_nothink] 44/150 32.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 45/150 32.5s out=131 problems=[]
+[llm_qwen3-8b_nothink] 46/150 33.6s out=134 problems=[]
+[llm_qwen3-8b_nothink] 47/150 30.8s out=133 problems=[]
+[llm_qwen3-8b_nothink] 48/150 36.4s out=133 problems=[]
+[llm_qwen3-8b_nothink] 49/150 29.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 50/150 27.5s out=131 problems=[]
+[llm_qwen3-8b_nothink] 51/150 32.7s out=131 problems=[]
+[llm_qwen3-8b_nothink] 52/150 29.7s out=133 problems=[]
+[llm_qwen3-8b_nothink] 53/150 29.0s out=131 problems=[]
+[llm_qwen3-8b_nothink] 54/150 30.2s out=134 problems=[]
+[llm_qwen3-8b_nothink] 55/150 27.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 56/150 26.8s out=131 problems=[]
+[llm_qwen3-8b_nothink] 57/150 28.4s out=131 problems=[]
+[llm_qwen3-8b_nothink] 58/150 32.6s out=131 problems=[]
+[llm_qwen3-8b_nothink] 59/150 30.1s out=131 problems=[]
+[llm_qwen3-8b_nothink] 60/150 33.3s out=131 problems=[]
+[llm_qwen3-8b_nothink] 61/150 29.4s out=131 problems=[]
+[llm_qwen3-8b_nothink] 62/150 28.8s out=137 problems=[]
+[llm_qwen3-8b_nothink] 63/150 29.3s out=133 problems=[]
+[llm_qwen3-8b_nothink] 64/150 27.0s out=131 problems=[]
+[llm_qwen3-8b_nothink] 65/150 25.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 66/150 25.3s out=131 problems=[]
+[llm_qwen3-8b_nothink] 67/150 26.7s out=133 problems=[]
+[llm_qwen3-8b_nothink] 68/150 28.6s out=131 problems=[]
+[llm_qwen3-8b_nothink] 69/150 27.6s out=131 problems=[]
+[llm_qwen3-8b_nothink] 70/150 26.3s out=133 problems=[]
+[llm_qwen3-8b_nothink] 71/150 29.7s out=136 problems=[]
+[llm_qwen3-8b_nothink] 72/150 29.4s out=133 problems=[]
+[llm_qwen3-8b_nothink] 73/150 24.7s out=131 problems=[]
+[llm_qwen3-8b_nothink] 74/150 26.9s out=131 problems=[]
+[llm_qwen3-8b_nothink] 75/150 26.5s out=133 problems=[]
+[llm_qwen3-8b_nothink] 76/150 27.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 77/150 13.6s out=45 problems=['missing_label']
+[llm_qwen3-8b_nothink] 78/150 13.3s out=45 problems=['missing_label']
+[llm_qwen3-8b_nothink] 79/150 27.2s out=140 problems=[]
+[llm_qwen3-8b_nothink] 80/150 27.2s out=133 problems=[]
+[llm_qwen3-8b_nothink] 81/150 28.2s out=134 problems=[]
+[llm_qwen3-8b_nothink] 82/150 26.7s out=131 problems=[]
+[llm_qwen3-8b_nothink] 83/150 25.9s out=131 problems=[]
+[llm_qwen3-8b_nothink] 84/150 26.7s out=132 problems=[]
+[llm_qwen3-8b_nothink] 85/150 27.8s out=131 problems=[]
+[llm_qwen3-8b_nothink] 86/150 28.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 87/150 27.1s out=133 problems=[]
+[llm_qwen3-8b_nothink] 88/150 26.5s out=133 problems=[]
+[llm_qwen3-8b_nothink] 89/150 26.4s out=133 problems=[]
+[llm_qwen3-8b_nothink] 90/150 26.3s out=131 problems=[]
+[llm_qwen3-8b_nothink] 91/150 25.8s out=133 problems=[]
+[llm_qwen3-8b_nothink] 92/150 29.4s out=131 problems=[]
+[llm_qwen3-8b_nothink] 93/150 28.5s out=133 problems=[]
+[llm_qwen3-8b_nothink] 94/150 25.9s out=131 problems=[]
+[llm_qwen3-8b_nothink] 95/150 33.8s out=138 problems=[]
+[llm_qwen3-8b_nothink] 96/150 15.8s out=60 problems=['missing_label']
+[llm_qwen3-8b_nothink] 97/150 27.0s out=131 problems=[]
+[llm_qwen3-8b_nothink] 98/150 29.1s out=131 problems=[]
+[llm_qwen3-8b_nothink] 99/150 26.7s out=131 problems=[]
+[llm_qwen3-8b_nothink] 100/150 27.4s out=132 problems=[]
+[llm_qwen3-8b_nothink] 101/150 26.7s out=131 problems=[]
+[llm_qwen3-8b_nothink] 102/150 26.1s out=133 problems=[]
+[llm_qwen3-8b_nothink] 103/150 26.0s out=131 problems=[]
+[llm_qwen3-8b_nothink] 104/150 25.0s out=138 problems=[]
+[llm_qwen3-8b_nothink] 105/150 26.8s out=133 problems=[]
+[llm_qwen3-8b_nothink] 106/150 27.1s out=134 problems=[]
+[llm_qwen3-8b_nothink] 107/150 26.6s out=131 problems=[]
+[llm_qwen3-8b_nothink] 108/150 28.9s out=134 problems=[]
+[llm_qwen3-8b_nothink] 109/150 26.3s out=131 problems=[]
+[llm_qwen3-8b_nothink] 110/150 25.1s out=137 problems=[]
+[llm_qwen3-8b_nothink] 111/150 28.1s out=134 problems=[]
+[llm_qwen3-8b_nothink] 112/150 24.9s out=133 problems=[]
+[llm_qwen3-8b_nothink] 113/150 25.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 114/150 26.3s out=133 problems=[]
+[llm_qwen3-8b_nothink] 115/150 23.4s out=131 problems=[]
+[llm_qwen3-8b_nothink] 116/150 25.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 117/150 24.0s out=133 problems=[]
+[llm_qwen3-8b_nothink] 118/150 23.4s out=131 problems=[]
+[llm_qwen3-8b_nothink] 119/150 24.5s out=135 problems=[]
+[llm_qwen3-8b_nothink] 120/150 11.4s out=44 problems=['missing_label']
+[llm_qwen3-8b_nothink] 121/150 24.1s out=133 problems=[]
+[llm_qwen3-8b_nothink] 122/150 24.2s out=133 problems=[]
+[llm_qwen3-8b_nothink] 123/150 25.8s out=134 problems=[]
+[llm_qwen3-8b_nothink] 124/150 25.1s out=137 problems=[]
+[llm_qwen3-8b_nothink] 125/150 25.8s out=133 problems=[]
+[llm_qwen3-8b_nothink] 126/150 25.4s out=133 problems=[]
+[llm_qwen3-8b_nothink] 127/150 24.7s out=133 problems=[]
+[llm_qwen3-8b_nothink] 128/150 25.6s out=132 problems=[]
+[llm_qwen3-8b_nothink] 129/150 27.6s out=140 problems=[]
+[llm_qwen3-8b_nothink] 130/150 23.9s out=131 problems=[]
+[llm_qwen3-8b_nothink] 131/150 25.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 132/150 25.8s out=133 problems=[]
+[llm_qwen3-8b_nothink] 133/150 16.2s out=61 problems=['missing_label']
+[llm_qwen3-8b_nothink] 134/150 24.4s out=122 problems=['missing_label']
+[llm_qwen3-8b_nothink] 135/150 25.1s out=131 problems=[]
+[llm_qwen3-8b_nothink] 136/150 25.6s out=131 problems=[]
+[llm_qwen3-8b_nothink] 137/150 24.5s out=131 problems=[]
+[llm_qwen3-8b_nothink] 138/150 26.9s out=139 problems=[]
+[llm_qwen3-8b_nothink] 139/150 24.4s out=131 problems=[]
+[llm_qwen3-8b_nothink] 140/150 25.6s out=131 problems=[]
+[llm_qwen3-8b_nothink] 141/150 23.6s out=122 problems=['missing_label']
+[llm_qwen3-8b_nothink] 142/150 25.2s out=134 problems=[]
+[llm_qwen3-8b_nothink] 143/150 26.2s out=131 problems=[]
+[llm_qwen3-8b_nothink] 144/150 23.5s out=131 problems=[]
+[llm_qwen3-8b_nothink] 145/150 12.3s out=45 problems=['missing_label']
+[llm_qwen3-8b_nothink] 146/150 25.3s out=133 problems=[]
+[llm_qwen3-8b_nothink] 147/150 24.9s out=133 problems=[]
+[llm_qwen3-8b_nothink] 148/150 25.8s out=131 problems=[]
+[llm_qwen3-8b_nothink] 149/150 25.6s out=131 problems=[]
+[llm_qwen3-8b_nothink] 150/150 25.3s out=139 problems=[]
+[llm_qwen3-8b_think] 2/40 111.5s out=677 problems=[]
+[llm_qwen3-8b_think] 3/40 141.8s out=855 problems=[]
+[llm_qwen3-8b_think] 4/40 166.8s out=1006 problems=[]
+[llm_qwen3-8b_think] 5/40 61.9s out=365 problems=['missing_label']
+[llm_qwen3-8b_think] 6/40 117.4s out=648 problems=[]
+[llm_qwen3-8b_think] 7/40 301.4s out=1679 problems=[]
+[llm_qwen3-8b_think] 8/40 79.6s out=494 problems=[]
+[llm_qwen3-8b_think] 9/40 81.7s out=505 problems=[]
+[llm_qwen3-8b_think] 10/40 102.2s out=634 problems=[]
+[llm_qwen3-8b_think] 11/40 85.6s out=539 problems=[]
+[llm_qwen3-8b_think] 12/40 159.3s out=993 problems=[]
+[llm_qwen3-8b_think] 13/40 63.8s out=404 problems=['missing_label']
+[llm_qwen3-8b_think] 14/40 72.3s out=454 problems=[]
+[llm_qwen3-8b_think] 15/40 75.7s out=473 problems=[]
+[llm_qwen3-8b_think] 16/40 213.6s out=1320 problems=[]
+[llm_qwen3-8b_think] 17/40 79.4s out=491 problems=[]
+[llm_qwen3-8b_think] 18/40 87.1s out=557 problems=[]
+[llm_qwen3-8b_think] 19/40 128.8s out=814 problems=[]
+[llm_qwen3-8b_think] 20/40 76.3s out=472 problems=['missing_label']
+[llm_qwen3-8b_think] 21/40 44.6s out=277 problems=[]
+[llm_qwen3-8b_think] 22/40 102.5s out=650 problems=[]
+[llm_qwen3-8b_think] 23/40 100.7s out=633 problems=[]
+[llm_qwen3-8b_think] 24/40 80.8s out=504 problems=[]
+[llm_qwen3-8b_think] 25/40 92.6s out=579 problems=[]
+[llm_qwen3-8b_think] 26/40 71.9s out=443 problems=[]
+[llm_qwen3-8b_think] 27/40 93.1s out=584 problems=[]
+[llm_qwen3-8b_think] 28/40 72.3s out=453 problems=[]
+[llm_qwen3-8b_think] 29/40 111.9s out=717 problems=[]
+[llm_qwen3-8b_think] 30/40 61.9s out=371 problems=[]
+[llm_qwen3-8b_think] 31/40 124.4s out=766 problems=[]
+[llm_qwen3-8b_think] 32/40 98.5s out=611 problems=[]
+[llm_qwen3-8b_think] 33/40 66.6s out=428 problems=[]
+[llm_qwen3-8b_think] 34/40 78.6s out=483 problems=[]
+[llm_qwen3-8b_think] 35/40 115.0s out=730 problems=[]
+[llm_qwen3-8b_think] 36/40 92.6s out=574 problems=['missing_label']
+[llm_qwen3-8b_think] 37/40 64.8s out=411 problems=[]
+[llm_qwen3-8b_think] 38/40 121.3s out=770 problems=[]
+[llm_qwen3-8b_think] 39/40 86.6s out=543 problems=[]
+[llm_qwen3-8b_think] 40/40 126.2s out=775 problems=[]

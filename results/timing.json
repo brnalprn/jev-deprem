@@ -1,0 +1,78 @@
+{
+  "tfidf_lr/val": {
+    "seconds_per_msg": 0.0031037890003062785,
+    "C": 16.0
+  },
+  "tfidf_lr/test": {
+    "seconds_per_msg": 0.0031037890003062785,
+    "C": 16.0
+  },
+  "deprem_bert_2023/test": {
+    "seconds_per_msg": 0.045375445997342466,
+    "batched_seconds_per_msg": 0.08739110813611618
+  },
+  "llm_qwen3-8b_nothink/test_small": {
+    "seconds_per_msg": 27.119010384006735,
+    "violation_rate": 0.06666666666666667,
+    "mean_output_tokens": 127.89333333333333,
+    "n": 150
+  },
+  "llm_qwen3-8b_think/test_small": {
+    "seconds_per_msg": 102.28837664000457,
+    "violation_rate": 0.1,
+    "mean_output_tokens": 627.975,
+    "n": 40
+  },
+  "laya_zeroshot/test_small": {
+    "seconds_per_msg": 1.4862272933358327,
+    "batched_seconds_per_msg": 1.3207386853328595,
+    "variant": "noul_en"
+  },
+  "laya_ft_human/test": {
+    "seconds_per_msg": 1.4862272933358327,
+    "batched_seconds_per_msg": 1.3207386853328595,
+    "variant": "noul_en",
+    "note": "same architecture as laya_zeroshot/test_small"
+  },
+  "laya_ft_llm/test": {
+    "seconds_per_msg": 1.4862272933358327,
+    "batched_seconds_per_msg": 1.3207386853328595,
+    "variant": "noul_en",
+    "note": "same architecture as laya_zeroshot/test_small"
+  },
+  "tfidf_human_same_msgs/test": {
+    "seconds_per_msg": 0.0031037890003062785,
+    "C": 16.0,
+    "note": "same architecture as tfidf_lr/test"
+  },
+  "tfidf_llm_soft_bal/test": {
+    "seconds_per_msg": 0.0031037890003062785,
+    "C": 16.0,
+    "note": "same architecture as tfidf_lr/test"
+  },
+  "tfidf_llm_soft/test": {
+    "seconds_per_msg": 0.0031037890003062785,
+    "C": 16.0,
+    "note": "same architecture as tfidf_lr/test"
+  },
+  "berturk_own/test": {
+    "seconds_per_msg": 0.058252416000177616,
+    "best_epoch": 3,
+    "val_macro_f1": 0.8441485031871643,
+    "train_minutes": 85
+  },
+  "rules/val": {
+    "seconds_per_msg": 0.00013269779999973254
+  },
+  "rules/test": {
+    "seconds_per_msg": 0.0001216311999996833
+  },
+  "llm_qwen3-8b_fewshot/test_small": {
+    "seconds_per_msg": 30.195330150000473,
+    "violation_rate": 0.0,
+    "mean_output_tokens": 123.0,
+    "n": 150,
+    "n_examples": 12,
+    "timing_note": "median: the mean includes a model-load call and runs that shared the CPU"
+  }
+}

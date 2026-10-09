@@ -1,0 +1,207 @@
+stream 3857 messages, start-up 3000 teacher labels, 4 s
+fixed/0.1/0        final macro-F1 0.484, missed rescue (test) 1, stream: auto error 0.710, auto missed rescue 5  [0.1 min]
+fixed/0.1/1        final macro-F1 0.484, missed rescue (test) 1, stream: auto error 0.710, auto missed rescue 5  [0.2 min]
+fixed/0.1/2        final macro-F1 0.484, missed rescue (test) 1, stream: auto error 0.711, auto missed rescue 5  [0.3 min]
+random/0.1/0       final macro-F1 0.519, missed rescue (test) 1, stream: auto error 0.705, auto missed rescue 4  [1.7 min]
+random/0.1/1       final macro-F1 0.524, missed rescue (test) 2, stream: auto error 0.706, auto missed rescue 5  [2.9 min]
+random/0.1/2       final macro-F1 0.521, missed rescue (test) 1, stream: auto error 0.706, auto missed rescue 5  [4.3 min]
+uncertain/0.1/0    final macro-F1 0.552, missed rescue (test) 3, stream: auto error 0.684, auto missed rescue 7  [5.8 min]
+uncertain/0.1/1    final macro-F1 0.545, missed rescue (test) 1, stream: auto error 0.686, auto missed rescue 6  [7.1 min]
+uncertain/0.1/2    final macro-F1 0.547, missed rescue (test) 1, stream: auto error 0.686, auto missed rescue 4  [8.4 min]
+cold/0.1/0         final macro-F1 0.382, missed rescue (test) 15, stream: auto error 0.521, auto missed rescue 129  [9.0 min]
+cold/0.1/1         final macro-F1 0.383, missed rescue (test) 9, stream: auto error 0.507, auto missed rescue 129  [9.5 min]
+cold/0.1/2         final macro-F1 0.278, missed rescue (test) 27, stream: auto error 0.515, auto missed rescue 169  [10.1 min]
+fixed/0.2/0        final macro-F1 0.484, missed rescue (test) 1, stream: auto error 0.686, auto missed rescue 3  [10.2 min]
+fixed/0.2/1        final macro-F1 0.484, missed rescue (test) 1, stream: auto error 0.687, auto missed rescue 4  [10.3 min]
+fixed/0.2/2        final macro-F1 0.484, missed rescue (test) 1, stream: auto error 0.686, auto missed rescue 5  [10.4 min]
+random/0.2/0       final macro-F1 0.548, missed rescue (test) 1, stream: auto error 0.681, auto missed rescue 6  [12.1 min]
+random/0.2/1       final macro-F1 0.534, missed rescue (test) 2, stream: auto error 0.689, auto missed rescue 1  [13.7 min]
+random/0.2/2       final macro-F1 0.537, missed rescue (test) 3, stream: auto error 0.677, auto missed rescue 5  [15.4 min]
+uncertain/0.2/0    final macro-F1 0.577, missed rescue (test) 1, stream: auto error 0.640, auto missed rescue 5  [17.2 min]
+uncertain/0.2/1    final macro-F1 0.587, missed rescue (test) 3, stream: auto error 0.638, auto missed rescue 5  [18.8 min]
+uncertain/0.2/2    final macro-F1 0.588, missed rescue (test) 2, stream: auto error 0.636, auto missed rescue 6  [20.5 min]
+cold/0.2/0         final macro-F1 0.487, missed rescue (test) 6, stream: auto error 0.453, auto missed rescue 122  [21.2 min]
+cold/0.2/1         final macro-F1 0.502, missed rescue (test) 13, stream: auto error 0.439, auto missed rescue 117  [21.9 min]
+cold/0.2/2         final macro-F1 0.488, missed rescue (test) 7, stream: auto error 0.448, auto missed rescue 124  [22.5 min]
+fixed/0.4/0        final macro-F1 0.484, missed rescue (test) 1, stream: auto error 0.646, auto missed rescue 1  [22.6 min]
+fixed/0.4/1        final macro-F1 0.484, missed rescue (test) 1, stream: auto error 0.642, auto missed rescue 1  [22.7 min]
+fixed/0.4/2        final macro-F1 0.484, missed rescue (test) 1, stream: auto error 0.645, auto missed rescue 1  [22.8 min]
+random/0.4/0       final macro-F1 0.596, missed rescue (test) 3, stream: auto error 0.646, auto missed rescue 2  [24.4 min]
+random/0.4/1       final macro-F1 0.597, missed rescue (test) 6, stream: auto error 0.650, auto missed rescue 2  [26.0 min]
+random/0.4/2       final macro-F1 0.606, missed rescue (test) 2, stream: auto error 0.655, auto missed rescue 7  [27.6 min]
+uncertain/0.4/0    final macro-F1 0.639, missed rescue (test) 4, stream: auto error 0.547, auto missed rescue 3  [29.3 min]
+uncertain/0.4/1    final macro-F1 0.645, missed rescue (test) 3, stream: auto error 0.546, auto missed rescue 1  [30.9 min]
+uncertain/0.4/2    final macro-F1 0.637, missed rescue (test) 2, stream: auto error 0.544, auto missed rescue 3  [33.2 min]
+cold/0.4/0         final macro-F1 0.613, missed rescue (test) 7, stream: auto error 0.318, auto missed rescue 74  [34.5 min]
+cold/0.4/1         final macro-F1 0.629, missed rescue (test) 12, stream: auto error 0.323, auto missed rescue 76  [35.9 min]
+cold/0.4/2         final macro-F1 0.614, missed rescue (test) 10, stream: auto error 0.329, auto missed rescue 88  [37.2 min]
+{
+ "fixed/0.1": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.48395730045385044,
+  "macro_f1_end_range": [
+   0.48395730045385044,
+   0.48395730045385044
+  ],
+  "human_labels": 400,
+  "test_missed_rescue_end": 1.0,
+  "stream_auto_error_rate": 0.7103461575547199,
+  "stream_auto_missed_rescue": 5.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "random/0.1": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.5213863393376569,
+  "macro_f1_end_range": [
+   0.519053993006239,
+   0.5238015059791838
+  ],
+  "human_labels": 400,
+  "test_missed_rescue_end": 1.3333333333333333,
+  "stream_auto_error_rate": 0.7058142898466878,
+  "stream_auto_missed_rescue": 4.666666666666667,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "uncertain/0.1": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.5479683885886026,
+  "macro_f1_end_range": [
+   0.5450362313742287,
+   0.5521408851337187
+  ],
+  "human_labels": 400,
+  "test_missed_rescue_end": 1.6666666666666667,
+  "stream_auto_error_rate": 0.6850834056503713,
+  "stream_auto_missed_rescue": 5.666666666666667,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "cold/0.1": {
+  "macro_f1_start": 0.0,
+  "macro_f1_end": 0.3477523201334675,
+  "macro_f1_end_range": [
+   0.2782101131396524,
+   0.3826153100606021
+  ],
+  "human_labels": 400,
+  "test_missed_rescue_end": 17.0,
+  "stream_auto_error_rate": 0.5142223507858451,
+  "stream_auto_missed_rescue": 142.33333333333334,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "fixed/0.2": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.48395730045385044,
+  "macro_f1_end_range": [
+   0.48395730045385044,
+   0.48395730045385044
+  ],
+  "human_labels": 800,
+  "test_missed_rescue_end": 1.0,
+  "stream_auto_error_rate": 0.686184712681278,
+  "stream_auto_missed_rescue": 4.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "random/0.2": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.5394060732029695,
+  "macro_f1_end_range": [
+   0.5339074050379474,
+   0.5476567397631332
+  ],
+  "human_labels": 800,
+  "test_missed_rescue_end": 2.0,
+  "stream_auto_error_rate": 0.6823683349689237,
+  "stream_auto_missed_rescue": 4.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "uncertain/0.2": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.5843191565739381,
+  "macro_f1_end_range": [
+   0.5774755334726284,
+   0.5884998953889139
+  ],
+  "human_labels": 800,
+  "test_missed_rescue_end": 2.0,
+  "stream_auto_error_rate": 0.6382073928688256,
+  "stream_auto_missed_rescue": 5.333333333333333,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "cold/0.2": {
+  "macro_f1_start": 0.0,
+  "macro_f1_end": 0.4927356981720941,
+  "macro_f1_end_range": [
+   0.4874545118190197,
+   0.502275372778261
+  ],
+  "human_labels": 800,
+  "test_missed_rescue_end": 8.666666666666666,
+  "stream_auto_error_rate": 0.4468433104350671,
+  "stream_auto_missed_rescue": 121.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "fixed/0.4": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.48395730045385044,
+  "macro_f1_end_range": [
+   0.48395730045385044,
+   0.48395730045385044
+  ],
+  "human_labels": 1600,
+  "test_missed_rescue_end": 1.0,
+  "stream_auto_error_rate": 0.6440702998080047,
+  "stream_auto_missed_rescue": 1.0,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "random/0.4": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.599492068636144,
+  "macro_f1_end_range": [
+   0.59620261494505,
+   0.6057486983518149
+  ],
+  "human_labels": 1600,
+  "test_missed_rescue_end": 3.6666666666666665,
+  "stream_auto_error_rate": 0.6504209127159948,
+  "stream_auto_missed_rescue": 3.6666666666666665,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "uncertain/0.4": {
+  "macro_f1_start": 0.48395730045385044,
+  "macro_f1_end": 0.6403759052613235,
+  "macro_f1_end_range": [
+   0.6368398421488664,
+   0.6451835265067593
+  ],
+  "human_labels": 1600,
+  "test_missed_rescue_end": 3.0,
+  "stream_auto_error_rate": 0.5457096440702999,
+  "stream_auto_missed_rescue": 2.3333333333333335,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ },
+ "cold/0.4": {
+  "macro_f1_start": 0.0,
+  "macro_f1_end": 0.618890604097606,
+  "macro_f1_end_range": [
+   0.6131736462190575,
+   0.629113048824601
+  ],
+  "human_labels": 1600,
+  "test_missed_rescue_end": 9.666666666666666,
+  "stream_auto_error_rate": 0.3231428149460936,
+  "stream_auto_missed_rescue": 79.33333333333333,
+  "stream_rescue": 1799,
+  "stream_messages": 3857
+ }
+}

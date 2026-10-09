@@ -1,0 +1,34 @@
+{
+ "None": {
+  "0.5": {
+   "val_macro": 0.7224879995021403,
+   "test_macro": 0.7527714194023205,
+   "missed_rescue": 63,
+   "rescue_precision": 0.9058201058201059
+  },
+  "cost": {
+   "val_macro": 0.758652334664541,
+   "test_macro": 0.7666292506360215,
+   "missed_rescue": 9,
+   "rescue_precision": 0.7777777777777778
+  },
+  "ece_test": 0.009884584433188145,
+  "ece_val": 0.013530162097120988
+ },
+ "balanced": {
+  "0.5": {
+   "val_macro": 0.796734425359134,
+   "test_macro": 0.8126389067217772,
+   "missed_rescue": 57,
+   "rescue_precision": 0.9007314524555904
+  },
+  "cost": {
+   "val_macro": 0.7593340402024825,
+   "test_macro": 0.7802891477787934,
+   "missed_rescue": 9,
+   "rescue_precision": 0.7724957555178268
+  },
+  "ece_test": 0.010792488318219535,
+  "ece_val": 0.009933324916370995
+ }
+}

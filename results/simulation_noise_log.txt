@@ -1,0 +1,6 @@
+uncertain/0.2/0 final macro-F1 0.582
+uncertain/0.2/1 final macro-F1 0.578
+uncertain/0.2/2 final macro-F1 0.587
+random/0.2/0 final macro-F1 0.533
+random/0.2/1 final macro-F1 0.554
+random/0.2/2 final macro-F1 0.546

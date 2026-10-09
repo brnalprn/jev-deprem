@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yardım Talebi Gönder</title>
+<style>
+  /* The same porcelain and graphite Liquid Glass as the coordinator's board: the header is clear glass that bends the
+     page at its rim (.lg, refraction added by the script in Chromium), the content sits on frosted sheets (.glass). */
+  :root {
+    --ink: #1d1d1f; --ink2: #4f4f55; --muted: #86868b; --line: rgba(0, 0, 0, .08); --hair: rgba(0, 0, 0, .07);
+    --bg: #e9ebee; --grid: rgba(0, 0, 0, .045); --blob1: rgba(255, 255, 255, .95); --blob2: rgba(170, 174, 182, .38);
+    --glass: rgba(255, 255, 255, .46); --glass-hi: rgba(255, 255, 255, .86); --sheet: rgba(255, 255, 255, .66);
+    --card: rgba(255, 255, 255, .78); --field: rgba(255, 255, 255, .72); --tint: rgba(0, 0, 0, .045);
+    --rim: rgba(255, 255, 255, .95); --rim-soft: rgba(255, 255, 255, .45); --gloss: rgba(255, 255, 255, .6);
+    --drop: 0 1px 2px rgba(0, 0, 0, .05), 0 10px 28px rgba(0, 0, 0, .07);
+    --lift: 0 2px 6px rgba(0, 0, 0, .06), 0 18px 40px rgba(0, 0, 0, .12);
+    --graphite: #1d1d1f; --on-graphite: #fff;
+    --rescue: #d70015; --review: #b25000; --ok: #1f7a35; --focus: rgba(29, 29, 31, .28);
+    --font: -apple-system, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+    --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #f5f5f7; --ink2: #b8b8be; --muted: #8e8e93; --line: rgba(255, 255, 255, .1); --hair: rgba(255, 255, 255, .09);
+      --bg: #141416; --grid: rgba(255, 255, 255, .04); --blob1: rgba(255, 255, 255, .07); --blob2: rgba(120, 120, 130, .16);
+      --glass: rgba(46, 46, 52, .46); --glass-hi: rgba(84, 84, 92, .72); --sheet: rgba(32, 32, 36, .68);
+      --card: rgba(38, 38, 42, .82); --field: rgba(255, 255, 255, .07); --tint: rgba(255, 255, 255, .07);
+      --rim: rgba(255, 255, 255, .2); --rim-soft: rgba(255, 255, 255, .08); --gloss: rgba(255, 255, 255, .1);
+      --drop: 0 1px 2px rgba(0, 0, 0, .4), 0 12px 30px rgba(0, 0, 0, .35); --lift: 0 2px 8px rgba(0, 0, 0, .45), 0 20px 44px rgba(0, 0, 0, .5);
+      --graphite: #f5f5f7; --on-graphite: #1d1d1f; --rescue: #ff6961; --review: #ffb340; --ok: #5fd37a; --focus: rgba(245, 245, 247, .35);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #f5f5f7; --ink2: #b8b8be; --muted: #8e8e93; --line: rgba(255, 255, 255, .1); --hair: rgba(255, 255, 255, .09);
+    --bg: #141416; --grid: rgba(255, 255, 255, .04); --blob1: rgba(255, 255, 255, .07); --blob2: rgba(120, 120, 130, .16);
+    --glass: rgba(46, 46, 52, .46); --glass-hi: rgba(84, 84, 92, .72); --sheet: rgba(32, 32, 36, .68);
+    --card: rgba(38, 38, 42, .82); --field: rgba(255, 255, 255, .07); --tint: rgba(255, 255, 255, .07);
+    --rim: rgba(255, 255, 255, .2); --rim-soft: rgba(255, 255, 255, .08); --gloss: rgba(255, 255, 255, .1);
+    --drop: 0 1px 2px rgba(0, 0, 0, .4), 0 12px 30px rgba(0, 0, 0, .35); --lift: 0 2px 8px rgba(0, 0, 0, .45), 0 20px 44px rgba(0, 0, 0, .5);
+    --graphite: #f5f5f7; --on-graphite: #1d1d1f; --rescue: #ff6961; --review: #ffb340; --ok: #5fd37a; --focus: rgba(245, 245, 247, .35);
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { -webkit-text-size-adjust: 100%; }
+  /* graph paper under the glass, so the bending at the rim of the controls is visible even on an empty page */
+  body { margin: 0; min-height: 100vh; color: var(--ink); font-family: var(--font); font-size: 15px; line-height: 1.45;
+         background-color: var(--bg); -webkit-font-smoothing: antialiased;
+         background-image: radial-gradient(70vw 45vw at 88% -12%, var(--blob1), transparent 70%),
+                           radial-gradient(60vw 55vw at -12% 108%, var(--blob2), transparent 70%),
+                           linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+         background-size: auto, auto, 28px 28px, 28px 28px; background-attachment: fixed; }
+  button, input, select, textarea { font: inherit; color: inherit; }
+
+  /* the control layer: clear glass with a bright rim (top-left), a soft lower rim and a gloss on the upper half */
+  .lg { position: relative; isolation: isolate; background: var(--glass);
+        -webkit-backdrop-filter: blur(14px) saturate(170%); backdrop-filter: blur(14px) saturate(170%);
+        box-shadow: inset 0 1px 0 var(--rim), inset 0 -1px 0 var(--rim-soft), var(--lift); }
+  .lg::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: -1;
+                background: linear-gradient(180deg, var(--gloss), transparent 52%),
+                            radial-gradient(90% 70% at 50% 125%, var(--rim-soft), transparent 70%); }
+  .lg::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+               background: linear-gradient(135deg, var(--rim), transparent 38%, transparent 62%, var(--rim-soft));
+               -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+               mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude; }
+  /* the content layer: frosted white sheets with a hairline edge */
+  .glass { background: var(--sheet); -webkit-backdrop-filter: blur(24px) saturate(140%); backdrop-filter: blur(24px) saturate(140%);
+           border: 1px solid var(--hair); border-radius: 24px; box-shadow: inset 0 1px 0 var(--rim), var(--drop); }
+
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .hdr { position: sticky; top: 0; z-index: 10; margin: 0 -4px 16px; padding: calc(12px + env(safe-area-inset-top)) 18px 12px;
+          border-radius: 0 0 26px 26px; }
+  .hdr h1 { font-size: 22px; margin: 0; letter-spacing: -.02em; }
+  .hdr p { margin: 2px 0 0; color: var(--ink2); font-size: 13.5px; overflow-wrap: anywhere; }
+  .btn { font: inherit; font-weight: 650; border: 1px solid var(--hair); background: var(--glass-hi); color: var(--ink); border-radius: 999px;
+         padding: 12px 10px; cursor: pointer; font-size: 14px; line-height: 1.2; transition: transform .15s, box-shadow .2s;
+         box-shadow: inset 0 1px 0 var(--rim), 0 1px 2px rgba(0, 0, 0, .06), 0 4px 12px rgba(0, 0, 0, .06); }
+  .btn:active { transform: scale(.97); }
+  .btn.main, .btn.on { background: linear-gradient(180deg, color-mix(in srgb, var(--graphite) 82%, #fff), var(--graphite) 55%); color: var(--on-graphite);
+                       border-color: transparent; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 2px 4px rgba(0, 0, 0, .14), 0 8px 20px rgba(0, 0, 0, .16); }
+  .btn:disabled { opacity: .5; }
+  input, textarea { width: 100%; font: inherit; color: inherit; border: 1px solid var(--hair); background: var(--field); border-radius: 16px;
+                    padding: 12px 14px; box-shadow: inset 0 1px 2px rgba(0, 0, 0, .04); }
+  @media (prefers-reduced-transparency: reduce) {
+    .lg, .glass { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; background: var(--bg); }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 0 16px calc(32px + env(safe-area-inset-bottom)); }
+  form { padding: 18px; display: grid; gap: 14px; }
+  label { font-size: 13px; font-weight: 600; color: var(--ink2); display: grid; gap: 6px; }
+  textarea { height: 140px; resize: vertical; }
+  .send { width: 100%; padding: 15px; font-size: 16px; margin-top: 2px; }
+  .msg { margin-top: 14px; padding: 14px 16px; font-size: 15px; font-weight: 600; }
+  .msg.ok { color: var(--ok); } .msg.err { color: var(--rescue); }
+  .note { font-size: 13px; color: var(--ink2); margin: 16px 4px 0; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hdr lg">
+    <h1>Yardım talebi</h1>
+    <p>İnternet gerekmez; talep koordinasyon bilgisayarına gider.</p>
+  </header>
+  <form id="f" class="glass">
+    <label>Ne gerekiyor?<textarea id="mesaj" required placeholder="Kaç kişi? Enkaz altında biri var mı? Neye ihtiyaç var?"></textarea></label>
+    <label>Adres<input id="adres" autocomplete="off" placeholder="İl, ilçe, mahalle, sokak, bina"></label>
+    <label>Geri dönüş için telefon<input id="tel" inputmode="tel" autocomplete="off"></label>
+    <button class="btn main send" id="send" type="submit">Gönder</button>
+  </form>
+  <div id="out"></div>
+  <p class="note">Talep yalnızca koordinasyon bilgisayarına kaydedilir. Acil durumda 112'yi aramayı da deneyin.</p>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+{ const t = new URLSearchParams(location.search).get("tema");  // ?tema=acik|koyu, e.g. for screenshots
+  if (t === "acik") document.documentElement.dataset.theme = "light"; else if (t === "koyu") document.documentElement.dataset.theme = "dark"; }
+let sent = 0;
+$("f").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  $("send").disabled = true;
+  try {
+    const r = await fetch("/api/gelen", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mesaj: $("mesaj").value, adres: $("adres").value, tel: $("tel").value }) });
+    if (!r.ok) throw new Error();
+    sent += 1;
+    $("out").className = "msg ok glass";
+    $("out").textContent = `Talep alındı (${sent}). Yeni bir talep yazabilirsiniz.`;
+    $("mesaj").value = ""; $("adres").value = ""; $("tel").value = "";
+  } catch {
+    $("out").className = "msg err glass";
+    $("out").textContent = "Gönderilemedi. Koordinasyon bilgisayarının Wi-Fi ağına bağlı olduğunuzu kontrol edin.";
+  }
+  $("send").disabled = false;
+});
+
+// ---- Liquid Glass refraction for the control layer (.lg). Chromium accepts an SVG filter as a backdrop-filter, so
+// the page under the glass is bent at the rounded rim like the edge of a lens: a displacement map pulls the backdrop
+// inward, strongest at the very edge. Safari and Firefox keep the frosted blur with the same highlights.
+(() => {
+  if (!/Chrome\//.test(navigator.userAgent) || matchMedia("(prefers-reduced-transparency: reduce)").matches) return;
+  const NS = "http://www.w3.org/2000/svg";
+  const defs = document.createElementNS(NS, "svg");
+  defs.setAttribute("aria-hidden", "true");
+  defs.style.cssText = "position:absolute;width:0;height:0;overflow:hidden";
+  document.body.appendChild(defs);
+
+  // red = horizontal shift, green = vertical shift (128 = none); only the rim (bezel) moves
+  function lensMap(w, h, r, bezel) {
+    const c = document.createElement("canvas");
+    c.width = w; c.height = h;
+    const ctx = c.getContext("2d"), img = ctx.createImageData(w, h), d = img.data;
+    for (let y = 0; y < h; y++) {
+      for (let x = 0; x < w; x++) {
+        const px = x + 0.5 - w / 2, py = y + 0.5 - h / 2;
+        const qx = Math.abs(px) - (w / 2 - r), qy = Math.abs(py) - (h / 2 - r);
+        const ox = Math.max(qx, 0), oy = Math.max(qy, 0);
+        const depth = -(Math.min(Math.max(qx, qy), 0) + Math.hypot(ox, oy) - r);  // distance inside the rounded edge
+        let dx = 0, dy = 0;
+        if (depth >= 0 && depth < bezel) {
+          let nx, ny;  // outward normal of the edge
+          if (qx > 0 && qy > 0) { const l = Math.hypot(ox, oy) || 1; nx = ox / l; ny = oy / l; } else if (qx > qy) { nx = 1; ny = 0; } else { nx = 0; ny = 1; }
+          const s = 1 - depth / bezel, m = s * s * (3 - 2 * s) * s;  // convex profile: steep at the rim
+          dx = -nx * Math.sign(px) * m; dy = -ny * Math.sign(py) * m;
+        }
+        const i = (y * w + x) * 4;
+        d[i] = 128 + dx * 127; d[i + 1] = 128 + dy * 127; d[i + 2] = 128; d[i + 3] = 255;
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+    return c.toDataURL();
+  }
+
+  function build(el, n) {
+    const box = el.getBoundingClientRect();
+    if (box.width < 4 || box.height < 4) return;
+    const w = Math.round(box.width), h = Math.round(box.height), id = `lg-${n}`;
+    const r = Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0, w / 2, h / 2);
+    const bezel = Math.min(22, h * 0.42);
+    let f = defs.querySelector(`#${id}`);
+    if (!f) { f = document.createElementNS(NS, "filter"); f.id = id; defs.appendChild(f); }
+    for (const [k, v] of Object.entries({ x: 0, y: 0, width: w, height: h, filterUnits: "userSpaceOnUse", "color-interpolation-filters": "sRGB" })) f.setAttribute(k, v);
+    f.innerHTML = `<feGaussianBlur in="SourceGraphic" stdDeviation="${el.dataset.blur || 1.6}" result="soft"/>
+      <feImage href="${lensMap(w, h, r, bezel)}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="map"/>
+      <feDisplacementMap in="soft" in2="map" scale="${el.dataset.bend || 44}" xChannelSelector="R" yChannelSelector="G" result="bent"/>
+      <feColorMatrix in="bent" type="saturate" values="1.7"/>`;
+    el.style.backdropFilter = `url(#${id})`;
+  }
+
+  const glass = [...document.querySelectorAll(".lg")];
+  let timer = 0;
+  const rebuild = () => { clearTimeout(timer); timer = setTimeout(() => glass.forEach(build), 100); };
+  const watch = new ResizeObserver(rebuild);
+  glass.forEach((el) => watch.observe(el));
+})();
+</script>
+</body>
+</html>

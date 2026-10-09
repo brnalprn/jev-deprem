@@ -1,0 +1,586 @@
+{
+ "note": "Three questions, with the near-copies merged (one request counts once): 1. Do the rescue requests follow the damage? The share of the requests that come from each province, against its share of    the collapsed buildings in the damage survey of the Ministry of Environment, Urbanisation and Climate Change. 2. Inside a province, how are the requests spread over the districts, against the population? 3. Is silence a property of the place or of the sample? Two random halves of the messages: of the places the radar lists    as silent in one half (places whose district's rate predicts at least 3 messages), how many are silent in the other    half? If the messages followed the population inside a district, the other half would have silenced such a place    with probability exp(-expected), a few per cent; the observed share says how far the messages are from that.",
+ "requests": 9265,
+ "rescue_requests": 4232,
+ "need_requests": 7582,
+ "located": {
+  "province": 0.9964555765595463,
+  "district": 0.9350189035916824,
+  "neighbourhood": 0.8369565217391305
+ },
+ "population_source": "TurkiyeAPI 2025 data set (after people left the quake zone)",
+ "balance": {
+  "collapsed_source": "Ağın Gözükızıl & Tezcan (2024), from Ministry of Environment (2023) survey",
+  "rows": [
+   {
+    "il": "Hatay",
+    "talep_payi": 0.6127,
+    "agirlik_payi": 0.4264,
+    "oran": 1.44
+   },
+   {
+    "il": "Kahramanmaraş",
+    "talep_payi": 0.191,
+    "agirlik_payi": 0.2321,
+    "oran": 0.82
+   },
+   {
+    "il": "Malatya",
+    "talep_payi": 0.01,
+    "agirlik_payi": 0.1589,
+    "oran": 0.06
+   },
+   {
+    "il": "Adıyaman",
+    "talep_payi": 0.1346,
+    "agirlik_payi": 0.1067,
+    "oran": 1.26
+   },
+   {
+    "il": "diğer",
+    "talep_payi": 0.0517,
+    "agirlik_payi": 0.0759,
+    "oran": 0.68
+   }
+  ]
+ },
+ "hatay_districts": [
+  {
+   "ilce": "Antakya",
+   "talep": 2179,
+   "talep_payi": 0.8674363057324841,
+   "nufus": 301855,
+   "nufus_payi": 0.19134647750186842
+  },
+  {
+   "ilce": "Defne",
+   "talep": 146,
+   "talep_payi": 0.058121019108280256,
+   "nufus": 139605,
+   "nufus_payi": 0.08849588375759335
+  },
+  {
+   "ilce": "İskenderun",
+   "talep": 92,
+   "talep_payi": 0.03662420382165605,
+   "nufus": 228149,
+   "nufus_payi": 0.14462409930454614
+  },
+  {
+   "ilce": "Kırıkhan",
+   "talep": 44,
+   "talep_payi": 0.01751592356687898,
+   "nufus": 108200,
+   "nufus_payi": 0.06858819256166757
+  },
+  {
+   "ilce": "Samandağ",
+   "talep": 38,
+   "talep_payi": 0.015127388535031847,
+   "nufus": 122952,
+   "nufus_payi": 0.0779395143423489
+  },
+  {
+   "ilce": "Arsuz",
+   "talep": 4,
+   "talep_payi": 0.0015923566878980893,
+   "nufus": 115077,
+   "nufus_payi": 0.07294753637170998
+  },
+  {
+   "ilce": "Hassa",
+   "talep": 3,
+   "talep_payi": 0.0011942675159235668,
+   "nufus": 57457,
+   "nufus_payi": 0.03642210517574615
+  },
+  {
+   "ilce": "Erzin",
+   "talep": 2,
+   "talep_payi": 0.0007961783439490446,
+   "nufus": 43103,
+   "nufus_payi": 0.027323076376946
+  },
+  {
+   "ilce": "Altınözü",
+   "talep": 1,
+   "talep_payi": 0.0003980891719745223,
+   "nufus": 69834,
+   "nufus_payi": 0.04426790979067923
+  },
+  {
+   "ilce": "Belen",
+   "talep": 1,
+   "talep_payi": 0.0003980891719745223,
+   "nufus": 37876,
+   "nufus_payi": 0.0240096708083708
+  },
+  {
+   "ilce": "Dörtyol",
+   "talep": 1,
+   "talep_payi": 0.0003980891719745223,
+   "nufus": 132987,
+   "nufus_payi": 0.08430072055636308
+  },
+  {
+   "ilce": "Reyhanlı",
+   "talep": 1,
+   "talep_payi": 0.0003980891719745223,
+   "nufus": 117645,
+   "nufus_payi": 0.07457539661661165
+  },
+  {
+   "ilce": "Kumlu",
+   "talep": 0,
+   "talep_payi": 0.0,
+   "nufus": 16242,
+   "nufus_payi": 0.010295835707824443
+  },
+  {
+   "ilce": "Payas",
+   "talep": 0,
+   "talep_payi": 0.0,
+   "nufus": 44530,
+   "nufus_payi": 0.028227654480324
+  },
+  {
+   "ilce": "Yayladağı",
+   "talep": 0,
+   "talep_payi": 0.0,
+   "nufus": 42019,
+   "nufus_payi": 0.026635926647400273
+  }
+ ],
+ "hatay_antakya": {
+  "share_of_hatay_requests": 0.8674363057324841,
+  "share_of_hatay_population": 0.19134647750186842,
+  "places": 95,
+  "heard": 68,
+  "population_heard": 0.8879693892763082
+ },
+ "provinces": {
+  "Hatay": {
+   "talep": 4128,
+   "nufus": 1577531,
+   "mahalle_toplam": 599,
+   "mahalle_duyulan": 299,
+   "nufus_duyulan": 0.779,
+   "ilk5_pay": 0.428,
+   "with_neighbourhood": 0.872577519379845,
+   "rescue_top5_share": 0.628
+  },
+  "Kahramanmaraş": {
+   "talep": 1542,
+   "nufus": 1146278,
+   "mahalle_toplam": 721,
+   "mahalle_duyulan": 175,
+   "nufus_duyulan": 0.526,
+   "ilk5_pay": 0.401,
+   "with_neighbourhood": 0.8437094682230869,
+   "rescue_top5_share": 0.706
+  },
+  "Adıyaman": {
+   "talep": 954,
+   "nufus": 617821,
+   "mahalle_toplam": 612,
+   "mahalle_duyulan": 78,
+   "nufus_duyulan": 0.574,
+   "ilk5_pay": 0.546,
+   "with_neighbourhood": 0.8291404612159329,
+   "rescue_top5_share": 0.716
+  },
+  "Malatya": {
+   "talep": 404,
+   "nufus": 755854,
+   "mahalle_toplam": 719,
+   "mahalle_duyulan": 92,
+   "nufus_duyulan": 0.505,
+   "ilk5_pay": 0.251,
+   "with_neighbourhood": 0.8094059405940595,
+   "rescue_top5_share": 0.724
+  },
+  "Gaziantep": {
+   "talep": 359,
+   "nufus": 2222415,
+   "mahalle_toplam": 737,
+   "mahalle_duyulan": 98,
+   "nufus_duyulan": 0.387,
+   "ilk5_pay": 0.28,
+   "with_neighbourhood": 0.8050139275766016,
+   "rescue_top5_share": 0.549
+  }
+ },
+ "under_heard_districts": [
+  {
+   "il": "Hatay",
+   "ilce": "Dörtyol",
+   "talep": 46,
+   "nufus": 132987,
+   "beklenen": 340.1,
+   "oran": 0.14
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Reyhanlı",
+   "talep": 16,
+   "nufus": 117645,
+   "beklenen": 300.8,
+   "oran": 0.05
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Arsuz",
+   "talep": 73,
+   "nufus": 115077,
+   "beklenen": 294.3,
+   "oran": 0.25
+  },
+  {
+   "il": "Adıyaman",
+   "ilce": "Kahta",
+   "talep": 32,
+   "nufus": 136769,
+   "beklenen": 193.5,
+   "oran": 0.17
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Altınözü",
+   "talep": 41,
+   "nufus": 69834,
+   "beklenen": 178.6,
+   "oran": 0.23
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Erzin",
+   "talep": 3,
+   "nufus": 43103,
+   "beklenen": 110.2,
+   "oran": 0.03
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Yayladağı",
+   "talep": 9,
+   "nufus": 42019,
+   "beklenen": 107.4,
+   "oran": 0.08
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Payas",
+   "talep": 22,
+   "nufus": 44530,
+   "beklenen": 113.9,
+   "oran": 0.19
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Afşin",
+   "talep": 14,
+   "nufus": 80124,
+   "beklenen": 99.4,
+   "oran": 0.14
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Belen",
+   "talep": 15,
+   "nufus": 37876,
+   "beklenen": 96.9,
+   "oran": 0.15
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Andırın",
+   "talep": 0,
+   "nufus": 31609,
+   "beklenen": 39.2,
+   "oran": 0.0
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Kumlu",
+   "talep": 7,
+   "nufus": 16242,
+   "beklenen": 41.5,
+   "oran": 0.17
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Çağlayancerit",
+   "talep": 6,
+   "nufus": 22440,
+   "beklenen": 27.8,
+   "oran": 0.22
+  },
+  {
+   "il": "Adıyaman",
+   "ilce": "Gerger",
+   "talep": 0,
+   "nufus": 14497,
+   "beklenen": 20.5,
+   "oran": 0.0
+  },
+  {
+   "il": "Adıyaman",
+   "ilce": "Sincik",
+   "talep": 4,
+   "nufus": 15801,
+   "beklenen": 22.4,
+   "oran": 0.18
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Nurhak",
+   "talep": 2,
+   "nufus": 11675,
+   "beklenen": 14.5,
+   "oran": 0.14
+  },
+  {
+   "il": "Malatya",
+   "ilce": "Darende",
+   "talep": 0,
+   "nufus": 24806,
+   "beklenen": 12.3,
+   "oran": 0.0
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Ekinözü",
+   "talep": 1,
+   "nufus": 9896,
+   "beklenen": 12.3,
+   "oran": 0.08
+  },
+  {
+   "il": "Adıyaman",
+   "ilce": "Samsat",
+   "talep": 2,
+   "nufus": 6834,
+   "beklenen": 9.7,
+   "oran": 0.21
+  },
+  {
+   "il": "Malatya",
+   "ilce": "Hekimhan",
+   "talep": 2,
+   "nufus": 17116,
+   "beklenen": 8.5,
+   "oran": 0.23
+  }
+ ],
+ "silent_places": [
+  {
+   "il": "Hatay",
+   "ilce": "Antakya",
+   "mahalle": "Alaattin Mahallesi",
+   "tur": "mahalle",
+   "nufus": 7094,
+   "beklenen": 55.1
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Antakya",
+   "mahalle": "Boşin Mahallesi",
+   "tur": "mahalle",
+   "nufus": 5970,
+   "beklenen": 46.4
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Antakya",
+   "mahalle": "Hacı Ömer Alpagot Mahallesi",
+   "tur": "mahalle",
+   "nufus": 3907,
+   "beklenen": 30.3
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Onikişubat",
+   "mahalle": "Hürriyet Mahallesi",
+   "tur": "mahalle",
+   "nufus": 19727,
+   "beklenen": 27.2
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Antakya",
+   "mahalle": "Paşaköy Mahallesi",
+   "tur": "mahalle",
+   "nufus": 2983,
+   "beklenen": 23.2
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Antakya",
+   "mahalle": "Madenboyu Mahallesi",
+   "tur": "mahalle",
+   "nufus": 2971,
+   "beklenen": 23.1
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Onikişubat",
+   "mahalle": "Yirmiikigün Mahallesi",
+   "tur": "mahalle",
+   "nufus": 15297,
+   "beklenen": 21.1
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Onikişubat",
+   "mahalle": "Tekerek Mahallesi",
+   "tur": "mahalle",
+   "nufus": 14951,
+   "beklenen": 20.6
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Onikişubat",
+   "mahalle": "Boğaziçi Mahallesi",
+   "tur": "mahalle",
+   "nufus": 11180,
+   "beklenen": 15.4
+  },
+  {
+   "il": "Adıyaman",
+   "ilce": "Merkez",
+   "mahalle": "İpekli Köyü",
+   "tur": "koy",
+   "nufus": 6681,
+   "beklenen": 14.1
+  },
+  {
+   "il": "Adıyaman",
+   "ilce": "Merkez",
+   "mahalle": "Taşpınar Köyü",
+   "tur": "koy",
+   "nufus": 6268,
+   "beklenen": 13.3
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Antakya",
+   "mahalle": "Aydınlıkevler Mahallesi",
+   "tur": "mahalle",
+   "nufus": 1605,
+   "beklenen": 12.5
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Onikişubat",
+   "mahalle": "Vadi Mahallesi",
+   "tur": "mahalle",
+   "nufus": 9011,
+   "beklenen": 12.4
+  },
+  {
+   "il": "Hatay",
+   "ilce": "Hassa",
+   "mahalle": "Yolçatı Mahallesi",
+   "tur": "mahalle",
+   "nufus": 8653,
+   "beklenen": 12.2
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Onikişubat",
+   "mahalle": "Akif İnan Mahallesi",
+   "tur": "mahalle",
+   "nufus": 8174,
+   "beklenen": 11.3
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Onikişubat",
+   "mahalle": "Cumhuriyet Mahallesi",
+   "tur": "mahalle",
+   "nufus": 7631,
+   "beklenen": 10.5
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Türkoğlu",
+   "mahalle": "Ceceli Mahallesi",
+   "tur": "mahalle",
+   "nufus": 7529,
+   "beklenen": 10.3
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Onikişubat",
+   "mahalle": "Selçuklu Mahallesi",
+   "tur": "mahalle",
+   "nufus": 7371,
+   "beklenen": 10.2
+  },
+  {
+   "il": "Adıyaman",
+   "ilce": "Merkez",
+   "mahalle": "Zey Köyü",
+   "tur": "koy",
+   "nufus": 4535,
+   "beklenen": 9.6
+  },
+  {
+   "il": "Kahramanmaraş",
+   "ilce": "Onikişubat",
+   "mahalle": "Karacaoğlan Mahallesi",
+   "tur": "mahalle",
+   "nufus": 6847,
+   "beklenen": 9.4
+  }
+ ],
+ "stability": {
+  "splits": 30,
+  "places": 2422,
+  "silent_in_both": 0.9099611507115074,
+  "heard_in_a_silent_in_b": 0.3138477589033352,
+  "listed_still_silent": 0.6865449558662309,
+  "listed_if_proportional": 0.01258831967198903,
+  "top20_still_silent": 0.6666666666666666,
+  "top20_if_proportional": 0.0006343920042053408
+ },
+ "stability_by_min_place": {
+  "1": {
+   "listed_per_half": 176.23333333333332,
+   "still_silent": 0.6855844798125053,
+   "if_proportional": 0.14910145059312127
+  },
+  "2": {
+   "listed_per_half": 83.86666666666666,
+   "still_silent": 0.6680106432337894,
+   "if_proportional": 0.039083835985088126
+  },
+  "3": {
+   "listed_per_half": 55.266666666666666,
+   "still_silent": 0.6865449558662309,
+   "if_proportional": 0.01258831967198903
+  },
+  "5": {
+   "listed_per_half": 26.6,
+   "still_silent": 0.6566772224295963,
+   "if_proportional": 0.0015411803519555672
+  },
+  "10": {
+   "listed_per_half": 11.0,
+   "still_silent": 0.7092631442631443,
+   "if_proportional": 6.389538383234714e-06
+  }
+ },
+ "scouting_top20": {
+  "places": 20,
+  "population": 158385,
+  "expected_messages": 388.2,
+  "districts": [
+   "Antakya",
+   "Hassa",
+   "Merkez",
+   "Onikişubat",
+   "Türkoğlu"
+  ]
+ }
+}

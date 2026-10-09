@@ -1,0 +1,83 @@
+[
+ {
+  "id": 1,
+  "ad": "Arama-kurtarma 1",
+  "il": "Hatay",
+  "ilce": "Antakya",
+  "beceriler": [
+   "arama-kurtarma"
+  ],
+  "kapasite": 1,
+  "kod": "3810",
+  "konum_notu": "",
+  "mahalle": "Odabaşı Mahallesi"
+ },
+ {
+  "id": 2,
+  "ad": "Arama-kurtarma 2",
+  "il": "Kahramanmaraş",
+  "ilce": "Elbistan",
+  "beceriler": [
+   "arama-kurtarma",
+   "ekipman"
+  ],
+  "kapasite": 1,
+  "kod": "3624",
+  "konum_notu": "",
+  "mahalle": "Ceyhan Mahallesi"
+ },
+ {
+  "id": 3,
+  "ad": "Sağlık ekibi",
+  "il": "Adıyaman",
+  "ilce": "",
+  "beceriler": [
+   "saglik"
+  ],
+  "kapasite": 2,
+  "kod": "1736",
+  "konum_notu": "",
+  "mahalle": ""
+ },
+ {
+  "id": 4,
+  "ad": "Lojistik ve araç",
+  "il": "Hatay",
+  "ilce": "",
+  "beceriler": [
+   "lojistik",
+   "arac",
+   "kesif"
+  ],
+  "kapasite": 3,
+  "kod": "8268",
+  "konum_notu": "",
+  "mahalle": ""
+ },
+ {
+  "id": 5,
+  "ad": "Arama-kurtarma 3",
+  "il": "Hatay",
+  "ilce": "Antakya",
+  "mahalle": "Kışlasaray Mahallesi",
+  "beceriler": [
+   "arama-kurtarma"
+  ],
+  "kapasite": 1,
+  "kod": "5172",
+  "konum_notu": ""
+ },
+ {
+  "id": 6,
+  "ad": "Keşif ekibi 1",
+  "il": "Hatay",
+  "ilce": "Defne",
+  "mahalle": "",
+  "beceriler": [
+   "kesif"
+  ],
+  "kapasite": 2,
+  "kod": "6075",
+  "konum_notu": ""
+ }
+]
