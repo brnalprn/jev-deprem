@@ -13,7 +13,7 @@ channel key; still, send only what a team needs.
     python app/lora_kopru.py --seri COM5           # a radio that prints each received text as one line (pip install pyserial)
     python app/lora_kopru.py --deneme              # no radio: type lines here as if they came over the air
 
-Not tested with real radios yet: range and delivery must be measured in the field (tubitak/ogrenci_calismalari/5_lora_menzil_deneyi.md).
+Not tested with real radios yet: range and delivery must be measured in the field.
 """
 import argparse
 import json

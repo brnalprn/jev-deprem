@@ -297,8 +297,8 @@ makro-F1 TF-IDF'te 0,753'ten 0,742'ye, BERTurk'te 0,853'ten 0,856'ya değişiyor
   kalır. Kartlar beyaz buzlu yüzey; renk yalnız anlam taşır (en acil ihtiyacın noktası ve kartın sol kenarı).
 - `app/lora_kopru.py`: USB'ye takılı LoRa radyosu (Meshtastic ya da satır yazan seri cihaz) ile uygulama arasında
   köprü. Gelen metin gelen kutusuna, `DURUM <kod> <görev> <durum>` görev durumuna gider; onaylanan görevler kısa mesaj
-  olarak radyoya gönderilir (ekip kodu gönderilmez). `--deneme` ile radyosuz sınandı; gerçek radyoyla menzil ölçümü
-  öğrencinin deneyi (`tubitak/ogrenci_calismalari/5_lora_menzil_deneyi.md`).
+  olarak radyoya gönderilir (ekip kodu gönderilmez). `--deneme` ile radyosuz sınandı; gerçek radyoyla menzil
+  henüz ölçülmedi.
 
 ### İhtiyacın büyüklüğü ve gecikmeler (`check_need.py`)
 
@@ -316,8 +316,7 @@ Gecikme ipuçları kurallarla okunur (`app/gecikme.py`). İpuçları mesajı yaz
 - Mesajların yalnız 287'sinde gün damgası var ve %80'i 10 Şubat.
 
 Okuma kontrolü: her ipucundan 40 örnek (tohum 2030, toplam 200) tek bir yapay zekâ oturumunda okundu; 1 yanlış (ilk gün
-gelip giden ekip "yarıda bıraktı" sayılmış), 5 sınırda. Bu insan kontrolü değildir. Öğrencinin aynı 200 örneği okuması için
-`tubitak/ogrenci_calismalari/gecikme_kontrol.py` ve `6_gecikme_ve_sessizlik_kontrolu.md`.
+gelip giden ekip "yarıda bıraktı" sayılmış), 5 sınırda. Bu insan kontrolü değildir.
 
 ### Sessizlik radarı (`app/silence.py`, `check_silence.py`)
 
@@ -343,8 +342,8 @@ radarı göstermeye yetmez. "Keşif görevi ekle" ilk 5 sessiz yeri göreve çev
   listenin uzunluğunu değiştiriyor (yarım örneklemde 176 yerden 11'e). `stability_by_min_place`.
 - En sessiz 20 yer 158.385 kişilik; toplam yaklaşık 388 mesaj beklenirdi (Antakya, Hassa, Onikişubat, Türkoğlu gibi ilçelerde).
 
-Sınırlar: radar gerçek ekiplerle denenmedi; yer adı çıkarmadaki kaçırmalar sessizliği şişirir (öğrenci kontrolü
-`6_gecikme_ve_sessizlik_kontrolu.md`); nüfus 2025 verisidir, yani insanların bölgeden ayrılmasından sonraki durumu gösterir.
+Sınırlar: radar gerçek ekiplerle denenmedi; yer adı çıkarmadaki kaçırmalar sessizliği şişirir;
+ nüfus 2025 verisidir, yani insanların bölgeden ayrılmasından sonraki durumu gösterir.
 
 ### Hata analizi
 
@@ -356,12 +355,6 @@ Etiketler üç gönüllünün çoğunluk oyu (güven 2/3 ya da 3/3). Test mesajl
 BERTurk bunlarda %40,2, oybirliği olanlarda %15,2 yanılıyor; hatalarının %54'ü bu grupta (`annotator_agreement`).
 
 Maliyet oranı r = 9 baştan konmuş bir varsayım. `rescue_cost_sensitivity_val` aynı takası doğrulama kümesinde gösteriyor.
-
-### Öğrencinin yapacağı çalışmalar
-
-`tubitak/ogrenci_calismalari/`: kendi etiketlemen (kappa), uzman görüşmesi (maliyet oranları), kullanıcı tatbikatı (el ve
-uygulama, karşı dengeli), SUS anketi, onam formu taslakları ve hesap betikleri. Jüri değerlendirmelerinde en çok puan
-kaybettiren iki eksik (sahiplik, gerçek kullanıcı kanıtı) bunlarla kapatılır.
 
 ## Hipotezler
 
@@ -412,24 +405,12 @@ Notlar:
 
 ## TÜBİTAK 2204-A raporu
 
-`tubitak/2204A_proje_raporu_TASLAK.docx`, resmî 2026-2027 proje yazma şablonuna yazılmış taslaktır.
-20 sayfaya sığmayan ek deneyler `tubitak/2204A_ek_belge_TASLAK.docx` dosyasındadır (E1–E21, 14 sayfa; başvuruda EK BELGELER
-bölümüne yüklenir). Rapor Word'de tam 20 sayfadır ve sayfa 20'de yaklaşık dört satır boşluk kalır: yeni metin eklersen
-taşar, önce Ek Belge'ye taşı.
-`python tubitak/build_report.py` taslağı sonuç dosyalarından yeniden üretir; bütün sayılar `results/` klasöründen okunur.
-Sarı vurgulu yerler öğrencinin dolduracağı ya da Colab sonuçlarıyla güncellenecek kısımlardır.
-Resmî şablon, rehber, çağrı metni ve ön değerlendirme ölçütleri `tubitak/kaynak/` altındadır.
-
-Taslak bir iskelettir. Çağrı metnine göre proje, öğrencinin kendi bilgi ve becerisiyle yapılmış olmalıdır.
-Değerlendirme formuna göre çalışmanın proje ekibince geliştirilmediği anlaşılırsa proje elenir.
-Metni kendi cümlelerinle yeniden yaz, kodları kendin çalıştır.
-Yapay Zekâ Araçları Kullanım Beyanı `build_report.py` içindedir: kodun, tabloların ve metin taslağının büyük bölümü ÜYZ ile
-üretildi; öğrencinin yaptıkları "İnsan müdahalesi" kısmında yazar. Bunlar değişirse beyanı da güncelle; jüriye söylediğinle
-beyan aynı olmalı.
+`python tubitak/build_report.py` proje raporunu ve ek belgeyi (E1–E21) resmî şablona yazar; bütün sayılar `results/`
+klasöründen okunur. Word dosyaları ve şablon depoda yoktur. Kodun, tabloların ve metin taslağının büyük bölümü üretken yapay
+zekâ (Claude) ile üretilmiştir; ayrıntı rapordaki Yapay Zekâ Araçları Kullanım Beyanı'ndadır.
 
 ## Sonraki adımlar
 
 1. Düşünme deneyini GPU'da 300 mesaja çıkar.
-2. Simülasyona gönüllü hatası (etiket gürültüsü) ve zamanla değişen ihtiyaç dağılımı ekle.
+2. Simülasyona zamanla değişen ihtiyaç dağılımı ekle.
 3. Sessizlik radarını gerçek bir ekiple dene: listelenen yerlere keşif gönderip gerçekten sessiz olup olmadıklarına bak.
-4. Jüri hazırlığı: `tubitak/juri_hazirlik.md`.

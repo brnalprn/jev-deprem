@@ -18,8 +18,8 @@ NAMES = {
     "Su": "Su", "Elektrik Kaynagi": "Elektrik", "Lojistik": "Lojistik",
 }
 # r = cost of missing the need / cost of a false alarm. These values are a starting assumption (an AI suggestion,
-# fixed before the test split was scored); tubitak/ogrenci_calismalari/2_uzman_gorusmesi.md shows how to replace
-# them with a disaster expert's answers.
+# fixed before the test split was scored); a disaster expert's
+# answers should replace them.
 COST_RATIO = {
     "Enkaz Kaldirma": 9.0, "Saglik": 4.0, "Arama Ekipmani": 3.0, "Su": 2.0, "Yemek": 2.0, "Barınma": 2.0,
     "Isinma": 2.0, "Giysi": 2.0, "Elektrik Kaynagi": 2.0, "Lojistik": 2.0,
