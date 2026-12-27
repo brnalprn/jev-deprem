@@ -68,6 +68,7 @@ POP11 = sum(p["population"] for p in json.loads((ROOT / "app" / "veri" / "provin
                              "Şanlıurfa", "Adana", "Kilis", "Elazığ"})
 SB = {row["il"]: row for row in SIL["balance"]["rows"]}  # province: share of requests, share of collapsed buildings
 SPR, SA, STB, SC = SIL["provinces"], SIL["hatay_antakya"], SIL["stability"], SIL["scouting_top20"]
+SEXP = json.loads((RES / "silence_experiment.json").read_text(encoding="utf-8"))  # check_silence_experiment.py
 W1_DIFF = {cap: [_SIM1[f"uncertain/{cap}/{k}"]["curve"][-1]["macro_f1"] - _SIM1[f"random/{cap}/{k}"]["curve"][-1]["macro_f1"]
                  for k in range(3)] for cap in (0.1, 0.2, 0.4)}
 W1_ALL_POSITIVE = all(d > 0 for v in W1_DIFF.values() for d in v)
@@ -365,9 +366,19 @@ add_text(P[0], " Yazılım")
 add_text(P[1], " Yapay Zekâ")
 add_text(P[2], " " + TITLE)
 
-# Yapay zekâ araçları kullanım beyanı (şablonun 4–20. paragrafları) bu sürümde yok; öğrenci kendi metnini ekleyecek.
-assert not P[20].text.strip()
-for i in range(4, 21):
+# Yapay zekâ araçları kullanım beyanı (şablonun 6–20. paragrafları). Öğrencinin 27.12.2026'da verdiği cevaplara göre; yapılanla aynı kalmalı.
+assert P[6].text.startswith("Yapay Zeka Araçları") and not P[20].text.strip()
+c = Cursor(doc, P[6])
+c.p("**Kullanılan araçlar:** Claude (Claude Code; Haiku 5.5 ve Opus 5.6 dahil), Eylül–Aralık 2026.", after=2)
+c.p("**Kullanım amacı:** Kod yazımı, deneylerin kurulması ve çözümlenmesi, literatür taraması, tablo, şekil ve rapor "
+    "metninin hazırlanması.", after=2)
+c.p("**Kullanım kapsamı:** Bütün bölümler; kodun, tabloların ve metin taslağının büyük bölümü ÜYZ ile üretilmiştir. "
+    "Maliyet oranları, etiket tanımları ve anahtar kelime listeleri ÜYZ önerisidir; hata analizi, konum ve gecikme "
+    "denetimlerindeki örnek mesajları da ÜYZ okumuştur.", after=2)
+c.p("**İnsan müdahalesi:** Proje fikri (sessizlik radarı dahil), deneylerin ve model eğitiminin çalıştırılması, "
+    "uygulamanın denenmesi ve kaynakların kontrolü öğrenciye aittir. Özet, Amaç, Giriş, Yöntem ve Bulgular bölümlerinin "
+    "bazı yerlerini öğrenci kendi cümleleriyle yazmıştır.", after=6)
+for i in (4, 5, *range(7, 21)):
     delete(P[i])
 
 # ---- Özet
@@ -485,6 +496,10 @@ c.p("Projenin ölçülebilir hedefleri şunlardır: sistemleri aynı test mesajl
 # ---- Giriş
 c = Cursor(doc, P[29])
 delete(P[30])
+c.p("Arama-kurtarmanın ne kadar zaman ve ekip istediği tek bir binada bile görülmektedir: 21 Aralık 2026'da Konya'nın "
+    "Karatay ilçesinde güçlendirme çalışması yapılan altı katlı bir bina çökmüş, enkazdaki son kişiye yaklaşık 18 saat "
+    "sonra ulaşılmış, üç kişi yaşamını yitirmiştir (Takvim, 2026). Büyük bir depremde ise binlerce enkazda aynı anda "
+    "çalışmak gerekir; ekiplerin önce nereye gideceğine karar vermek için yardım mesajları hızlı okunmalıdır.")
 c.p("Afetlerde sosyal medya mesajlarının otomatik işlenmesi kriz bilişimi olarak adlandırılan bir araştırma alanıdır. "
     "Imran vd. (2015) bu alandaki çalışmaları derlemiş; mesajların filtrelenmesi, insani yardım kategorilerine göre "
     "sınıflandırılması ve özetlenmesi gibi temel görevleri tanımlamıştır. Alam vd. (2021) 19 afete ait yaklaşık 77.000 "
@@ -646,7 +661,7 @@ c.p("**TF-IDF + lojistik regresyon.** Mesajlar 2–5 karakterlik ve 1–2 kelime
     "katsayısı doğrulama kümesinde {1, 4, 16} arasından seçilmiştir (C = 16).")
 c.p("**Anahtar kelime kuralı.** Eğitim gerektirmeyen en basit yöntem: her ihtiyaç için yazım çeşitleri dahil 28–49 kök "
     "(örneğin \"enkaz\", \"ses geliyor\", \"çadır\"), veri setine bakılmadan, etiket tanımlarından ve alan bilgisinden iki "
-    "ayrı ÜYZ oturumunda önerilip birleştirilmiş ve veride ayarlanmamıştır. Kökü geçen bütün ihtiyaçlar verilir, "
+    "ayrı Üretken Yapay Zekâ (ÜYZ) oturumunda önerilip birleştirilmiş ve veride ayarlanmamıştır. Kökü geçen bütün ihtiyaçlar verilir, "
     "hiçbiri geçmezse mesaj alakasız sayılır; evet/hayır kararı verdiği için güven skoru ve insana devretme "
     "uygulanamaz.")
 c.p("**BERTurk (bu projede eğitildi).** 128.000 kelimelik sözlüğe sahip, 12 katmanlı önceden eğitilmiş BERTurk modeli "
@@ -756,8 +771,7 @@ c = Cursor(doc, P[35])
 delete(P[36])
 old_table._tbl.getparent().remove(old_table._tbl)
 nxt = Cursor.tab + 1
-c.p(f"Projenin Eylül 2026 – Ocak 2027 dönemindeki iş-zaman çizelgesi Tablo {nxt}{de(nxt)} verilmiştir. [[Öğrenci: "
-    "gerçek tarihlerine göre düzenle.]]")
+c.p(f"Projenin Eylül 2026 – Ocak 2027 dönemindeki iş-zaman çizelgesi Tablo {nxt}{de(nxt)} verilmiştir.")
 c.table("Proje iş-zaman çizelgesi", [
     ["İşin adı", "Eylül", "Ekim", "Kasım", "Aralık", "Ocak"],
     ["Literatür taraması", "X", "X", "", "", ""],
@@ -823,7 +837,7 @@ c.p(f"Tablo {t_main} ve Ek Belge 1'deki E20 grafiğinde görüldüğü gibi gör
     + f"gerisinde kalmıştır (fark {ci(PAIR['own_berturk_vs_fewshot_llm'])}); TF-IDF modeliyle farkı "
     + ("anlamlıdır" if sig(PAIR['tfidf_vs_fewshot_llm']) else "anlamlı değildir")
     + f" (fark {ci(PAIR['tfidf_vs_fewshot_llm'])}). Tipli karar modeli eğitimsiz {f(r('laya_zeroshot')['macro_f1'])} "
-    f"makro-F1 ile en düşük başarıyı göstermiş ve mesaj başına {duration(S_LAYA)} sürmüştür (Tablo {t_main}'teki "
+    f"makro-F1 ile en düşük başarıyı göstermiş ve mesaj başına {duration(S_LAYA)} sürmüştür (Tablo {t_main}{de(t_main)}ki "
     "değerler 0,5 eşiğindedir; halkalar, elmaslar ve ayrıntılar: Ek Belge 1, E5 ve E20).")
 assert t_main == c.table(f"Aynı {N_H2H} test mesajında sistemlerin başarısı ve hızı", [
     ["Sistem", "Makro-F1 [%95 GA]", "Mikro-F1", "Makro-AUROC", "ECE", "Süre / mesaj"],
@@ -1067,7 +1081,7 @@ c.p(f"Başlangıç verisinin seçimi, makro-F1 ile kurtarma talepleri arasında 
     f"beklemiştir; etiketsiz başlayan sistemde kaçan talep az ({f(C20['stream_auto_missed_rescue'], 0)}) ama model ilk "
     f"turda boş olduğundan {f(C20['stream_backlog_rescue'], 0)} talep kuyrukta beklemiştir "
     f"({f(C20['stream_backlog_rescue_round1'], 0)}'ü ilk turda): etiketsiz başlamak talepleri kaçırmamakta, "
-    "geciktirmektedir. Anahtar kelime kurallarıyla başlayan sistem en yüksek makro-F1 değerine ulaşmış "
+    "geciktirmektedir. Anahtar kelime kurallarıyla başlayan sistem yüksek makro-F1 değerlerine ulaşmış "
     f"(%10, %20 ve %40 kapasitede {f(SIM['uncertain-rules/0.1']['macro_f1_end'])}, {f(K20['macro_f1_end'])} ve "
     f"{f(SIM['uncertain-rules/0.4']['macro_f1_end'])}; %20'de 3.000 dil modeli etiketine göre fark "
     f"{ci_sim(neg(SIMP['llm3000-vs-rules/0.2']['final']))}) ancak {f(K20['stream_auto_missed_rescue'], 0)} kurtarma "
@@ -1123,7 +1137,8 @@ c.p(f"Sessizlik rastlantı mı, yerin özelliği mi? Mesajlar bir ilçe içinde 
     "yerlerin çoğu rastgele boşluk değil, sistematik olarak az duyulan yerlerdir (H4). Radarın ilk 20 sessiz yeri "
     f"{thousands(round(SC['population'], -3) / 1000)} bin kişilik, toplam {thousands(SC['expected_messages'])} beklenen "
     "mesajlık küçük bir keşif listesidir. Radar sessizliğin nedenini bilmez: yıkım azdır, internet yoktur ya da "
-    "mesaj yazılmamıştır olabilir; bu yüzden yer yalnız keşif görevine önerilir, talep sıralaması değişmez.")
+    "mesaj yazılmamıştır olabilir; bu yüzden yer yalnız keşif görevine önerilir, talep sıralaması değişmez. "
+    "Kriz verisinde bu ayrım bilinen bir sorundur: veri izi bırakmayan yerler veri gölgesi kavramıyla anlatılır (Shelton vd., 2014); kriz verisinin sınırları analitik ve etik açıdan tartışılmıştır (Crawford ve Finn, 2015).")
 
 c.sub("Ek deneylerin özeti")
 c.p("Ek Belge 1'deki ek deneyler: dil modelinin düşünmesi, aynı "
@@ -1225,7 +1240,12 @@ c.items(numbered=True, lines=[
     "verilmiş, bir ilin ya da mahallenin sessiz görünmesi örneklemden de gelebilir. Sessizlik radarı hasar bilgisi "
     "yerine nüfusu kullanır, konum bulmadaki eksikler yüzünden bazı yerleri gerçekte olduğundan sessiz gösterebilir ve "
     "gerçek ekiplerle denenmemiştir. H4 ve radarın eşikleri (beklenen en az 3 mesaj) verilere bakıldıktan sonra "
-    "belirlenmiştir. Gecikme ipuçları mesajı yazanın beyanıdır; kurallarını yalnız bir ÜYZ oturumu denetlemiştir.",
+    "belirlenmiştir. "
+    f"Sentetik bir deneyde (Ek Belge 1, E21), ihtiyacın yerden yere değiştiği ve yazabilmenin eşit olduğu bir senaryoda "
+    f"nüfusa dayalı beklenen sayıyla sessiz yerlerin yalnızca %{pc(SEXP['synthetic_priors']['tau0.0_nufus']['precision']['mean'], 0)}'i "
+    f"ihtiyacı yüksek olanlardı; nüfus yerine kaba bir hasar tahmini kullanıldığında bu oran "
+    f"%{pc(SEXP['synthetic_priors']['tau0.0_hasar_s1.0']['precision']['mean'], 0)}'e çıktı. "
+    "Gecikme ipuçları mesajı yazanın beyanıdır; kurallarını yalnız bir ÜYZ oturumu denetlemiştir.",
 ])
 
 # ---- Öneriler
@@ -1337,6 +1357,8 @@ REFS = [
     "Wisconsin–Madison.",
     "Shelton, T., Poorthuis, A., Graham, M., & Zook, M. (2014). Mapping the data shadows of Hurricane Sandy: Uncovering "
     "the sociospatial dimensions of 'big data'. *Geoforum, 52*, 167–179.",
+    "Takvim. (2026, 23 Aralık). *Konya'da bina çöktü: 3 ölü, 10 yaralı! 6 kişi gözaltında*. "
+    "https://www.takvim.com.tr/guncel/2026/12/23/canli-konyada-6-katli-bina-coktu",
     "Toraman, C., Kucukkaya, I. E., Ozcelik, O., & Sahin, U. (2023). *Tweets under the rubble: Detection of messages "
     "calling for help in earthquake disaster* (arXiv:2302.13403). arXiv. https://doi.org/10.48550/arXiv.2302.13403",
     "Turgutalp, K., Ozturk, S., Koc, N. S., vd. (2026). Impact of crush syndrome severity on clinical outcomes after the "
@@ -1360,10 +1382,12 @@ for i in (51, 52, 53):
 c.sub("Ek 1. Kodlar, uygulama ve ek belge")
 c.p("Bütün deneyler sabit rastgele tohumlarla tekrarlanabilir; veri ve model sürümleri sabitlenmiştir. Sistemler "
     "run_*.py ve train_berturk.py, ölçümler evaluate.py ve evaluate_policy.py, simülasyon simulate.py ve paired_test.py "
-    "ile yeniden üretilir; çalıştırma sırası depodaki README dosyasındadır. [[Kod deposu bağlantısını ekle.]] Uygulama "
+    "ile yeniden üretilir; çalıştırma sırası depodaki README dosyasındadır. Kod deposu: "
+    "https://github.com/brnalprn/jev-deprem. Tanıtım sitesi: https://afet-koordinasyon-demo.vercel.app (hızlı modeli "
+    "bulutta çalıştıran, uydurma ekiplerle hazırlanmış bir deneme sürümüdür). Asıl uygulama "
     "internetsiz çalışır: \"python app/server.py\" komutundan sonra tarayıcıda http://localhost:8765 açılır; adrese "
     "\"?demo\" eklenirse uydurma örnek mesajlar yüklenir. Rapora sığmayan ek deneyler, etiket tanımları ve yönergeler "
-    "(E1–E20) başvuru sisteminde EK BELGELER bölümüne \"Ek Belge 1. Ek deneyler ve ayrıntılı sonuçlar\" adıyla "
+    "(E1–E21) başvuru sisteminde EK BELGELER bölümüne \"Ek Belge 1. Ek deneyler ve ayrıntılı sonuçlar\" adıyla "
     "yüklenmiştir.")
 
 # ---- EK BELGE: experiments that do not fit into the 20-page report; uploaded under EK BELGELER
@@ -1633,7 +1657,7 @@ c.p("Atama mantığı uydurma ekip ve taleplerden oluşan bir senaryoyla sınanm
 c.p(f"Konum bulma (app/location.py): test kümesindeki {LOC['n_test_rescue']} kurtarma talebinin {inde(LCOV['province'])} il, "
     f"{inde(LCOV['district'])} ilçe, {inde(LCOV['neighbourhood'])} mahalle bulunmuştur (yalnız deprem bölgesindeki 11 "
     f"ili tanıyan ilk sürümde il %{f(LV1['province'] * 100, 1)}, ilçe %{f(LV1['district'] * 100, 1)}). Kurallar "
-    "yazıldıktan sonra doğrulama kümesinden rastgele seçilen 100 kurtarma talebi, insan yerine bir ÜYZ oturumunda "
+    "yazıldıktan sonra doğrulama kümesinden rastgele seçilen 100 kurtarma talebi, insan yerine bir Üretken Yapay Zekâ (ÜYZ) oturumunda "
     f"okunmuştur: il {LV['province'].get('correct', 0)}, ilçe {LV['district'].get('correct', 0)} talepte doğrudur "
     f"(ilçe adı geçmeyen {LV['district'].get('correct_none', 0)} talepte ilçe verilmemiş, "
     f"{LV['district'].get('missed', 0)} talepte eksik); mahalle {LV['neighbourhood'].get('correct', 0)} talepte doğru, "
@@ -1789,6 +1813,77 @@ c.sub("E20. Süre ve doğruluk")
 c.figure(RES / "fig_hiz_dogruluk.png", f"Aynı {N_H2H} test mesajında sistemlerin mesaj başına süresi (logaritmik ölçek) "
          "ve makro-F1 değeri; halkalar eğitim verisinden seçilen eşiklerle elde edilen sonuçlar, elmaslar dil modelinin "
          "etiketleriyle eğitilen modellerdir", width=13)
+
+# ---- E21: the two tests of the radar (check_silence_experiment.py, results/silence_experiment.json)
+G, PR, RM = SEXP["synthetic_grid"], SEXP["synthetic_priors"], SEXP["real_extraction_misses"]
+c.sub("E21. Sessizlik radarı: iki sınama")
+c.p("Radar, sessiz yerleri nüfusa göre beklenen mesaj sayısına kıyaslar. Bu kural, sessizliğin ihtiyaçtan mı yoksa "
+    "yazamamaktan mı geldiğini ayırt edemez. İki sınama bunu sayıyla ölçer. Radarın kendi kuralı kullanılmıştır "
+    "(app/silence.py değiştirilmedi; kuralın üretim radarıyla 16 tekrarda birebir aynı çıktı verdiği kontrol edildi). "
+    "Kod check_silence_experiment.py, sonuçlar results/silence_experiment.json dosyasındadır.")
+c.p("A. Sentetik deney. Beş ildeki 3.388 mahalle ve köyün her biri için bir ihtiyaç ve bir yazabilme oranı bilinerek "
+    "üretilmiştir. Mesaj sayısı nüfus, ihtiyaç ve yazabilme oranının çarpımıyla orantılıdır; bir mesajda mahalle adının "
+    "bulunma olasılığı %84'tür ve toplam 7.000 mesaj üretilir. İhtiyaç ilçeler arasında (σ = 0,5) ve ilçe içinde (σ, 0 ile "
+    "1,5 arasında) değişir; yazabilme oranı (τ) ya eşittir ya da değişkendir. Her koşul 30 kez tekrarlanmıştır. İsabet, "
+    "radarın sessiz dediği yerlerden ihtiyacı medyanın üstünde olanların payıdır; karşılaştırma, aynı yerler arasından "
+    "rastgele seçimdir.")
+rows = []
+for key, v in G.items():
+    sig, tau = key.replace("sigma", "").split("_tau")
+    rows.append([f"σ = {sig}, τ = {tau}", f(v["flagged"]["mean"], 0), f(v["precision"]["mean"], 2),
+                 f"{f(v['precision']['p2.5'], 2)}–{f(v['precision']['p97.5'], 2)}", f(v["base"]["mean"], 2),
+                 f(v["lift"]["mean"], 2)])
+c.table("Sessiz yerlerde ihtiyacı yüksek olanların payı (isabet) ve rastgele seçimle karşılaştırma", [
+    ["Koşul", "Sessiz yer (ortalama)", "İsabet", "İsabet [%95 aralık]", "Rastgele seçim", "Oran"],
+    *rows,
+], [3.4, 2.4, 1.8, 3.2, 2.4, 1.6], size=9, left_cols=(0,))
+c.p("Bulgular. İhtiyaç herkeste eşitse (σ = 0), radarın sessiz dediği yerler rastgele seçimden ayrılmaz (oran "
+    f"{f(G['sigma0.0_tau0.0']['lift']['mean'], 2)}, yazabilme değişkense {f(G['sigma0.0_tau1.0']['lift']['mean'], 2)}). "
+    "İhtiyaç yerden yere değiştiğinde ve yazabilme eşitse (σ = 1, τ = 0), sessiz yerlerin yalnızca "
+    f"%{pc(PR['tau0.0_nufus']['precision']['mean'], 0)}'i ihtiyacı yüksek olanlardı; rastgele seçimde bu oran "
+    f"%{pc(PR['tau0.0_nufus']['base']['mean'], 0)}'tı. Bu koşulda radar en az ihtiyacı olan yerlere keşif gönderebilir: "
+    "sessizlik ihtiyacın yokluğu da olabilir. Yazabilme de değişkense (σ = 1, τ = 1) isabet "
+    f"%{pc(PR['tau1.0_nufus']['precision']['mean'], 0)}'te kalır ve rastgele seçimin "
+    f"(%{pc(PR['tau1.0_nufus']['base']['mean'], 0)}) altındadır.")
+c.p("Nüfus yerine bir hasar tahmini kullanıldığında (tahminin ihtiyaçtan sapması log ölçeğinde s ile gösterilir; s = 0 "
+    "mükemmel tahmindir) aynı sessiz yerler yeniden seçilmiştir; her tahmin aynı tekrarları paylaşır (σ = 1).")
+prow = []
+for label, key in [("Nüfus (radarın bugünkü kuralı)", "nufus"), ("Hasar tahmini, s = 0 (mükemmel)", "hasar_mukemmel_s0"),
+                   ("Hasar tahmini, s = 0,3", "hasar_s0.3"), ("Hasar tahmini, s = 1,0", "hasar_s1.0")]:
+    a, b = PR[f"tau0.0_{key}"], PR[f"tau1.0_{key}"]
+    prow.append([label, f(a["precision"]["mean"], 2), f(b["precision"]["mean"], 2), f(a["flagged"]["mean"], 0),
+                 f(b["flagged"]["mean"], 0)])
+c.table("Sessiz yerlerde isabet: beklenen mesajın dayanağına göre", [
+    ["Beklenen mesajın dayanağı", "İsabet, yazabilme eşit (τ = 0)", "İsabet, yazabilme değişken (τ = 1)",
+     "Sessiz yer, τ = 0", "Sessiz yer, τ = 1"],
+    *prow,
+], [4.6, 2.9, 3.0, 2.2, 2.2], size=9, left_cols=(0,))
+c.p("Mükemmel tahmin (s = 0) ile s = 0,3 arasındaki küçük fark gürültüdür: iki durumda da işaretlenen yer sayısı beş "
+    "veya daha azdır ve güven aralıkları çok geniştir. Önemli olan, tahminin ihtiyaçla ilişkili olmasının nüfustan çok "
+    "daha iyi isabet sağlamasıdır.")
+c.p("B. Gerçek veri. Konum çıkarmadaki kaçırmaları taklit etmek için 6.431 konumlu talebin mahalle adları rastgele silinmiştir "
+    "(her oran 30 kez). Konum denetiminde (100 talep; bir yapay zekâ okuması, insan değil) 84 mahalle doğru, 4 kaçırılmış, "
+    "1 yanlış bulunmuştur; yani kaçırma oranı yaklaşık %5'tir.")
+mrows = [["Hiçbiri (taban çizgisi)", f(RM["silent_base"], 0), "–", "–", "1,00", "1,00"]]
+for p_miss in ("0.05", "0.1", "0.2", "0.3"):
+    m = RM["miss"][p_miss]
+    mrows.append([f"%{pc(float(p_miss), 0)}", f(m["silent_mean"], 1), f(m["new_silent_mean"], 1), f(m["lost_mean"], 1),
+                  f(m["jaccard_mean"], 2), f(m["top20_overlap_mean"], 2)])
+c.table("Mahalle adları silindiğinde sessiz listenin değişmesi (30 tekrarın ortalaması)", [
+    ["Silinen ad oranı", "Sessiz yer", "Yeni sessiz yer", "Kaybolan", "Örtüşme (Jaccard)", "İlk 20'nin örtüşmesi"],
+    *mrows,
+], [3.4, 2.2, 2.6, 2.2, 2.9, 3.0], size=9, left_cols=(0,))
+c.p(f"Sonuç: adların %5'i silindiğinde sessiz listenin %{pc(RM['miss']['0.05']['jaccard_mean'], 0)}'i aynı kalıyor, ilk 20 yerin "
+    f"%{pc(RM['miss']['0.05']['top20_overlap_mean'], 0)}'i değişmiyor ve her çalıştırmada ortalama "
+    f"{f(RM['miss']['0.05']['new_silent_mean'], 0)} yeni sessiz yer çıkıyor. Oran %10'a çıktığında örtüşme "
+    f"{f(RM['miss']['0.1']['jaccard_mean'], 2)}'ye, %30'da {f(RM['miss']['0.3']['jaccard_mean'], 2)}'ye düşüyor. Mevcut "
+    "konum çıkarma kalitesinde liste büyük ölçüde kararlıdır; yine de keşif için listenin tamamı yerine ilk 20 yere bakmak "
+    "daha güvenlidir.")
+c.p("Sınırlar. İhtiyaç ve yazabilme oranı sentetik olarak bağımsız çekilmiştir; gerçekte ikisi bağlı olabilir (hasarlı yerde "
+    "ihtiyaç artar, iletişim kesilebilir). Deney gerçek bir hasar haritasıyla sınanmamıştır. Kapsama, yani ihtiyacı yüksek ve "
+    "sessiz yerlerin listeye girme payı en fazla "
+    f"%{pc(max(v['recall']['mean'] for v in list(G.values()) + list(PR.values())), 0)} kalmıştır: radar bir kapsama aracı "
+    "değil, bir keşif listesidir. Gerçek ekiplerle sınanmamıştır.")
 
 EK_OUT = HERE / "2204A_ek_belge_TASLAK.docx"
 ek.save(str(EK_OUT))

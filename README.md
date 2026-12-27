@@ -5,6 +5,8 @@ kısa ve tipli bir karar için (bu mesajda hangi yardım ihtiyaçları var?) kel
 düşünen bir dil modeli mi, yoksa tek geçişte tipli ve olasılıklı cevap veren bir
 "Sistem 1" modeli mi daha iyi?
 
+Tanıtım sitesi: https://afet-koordinasyon-demo.vercel.app (hızlı model, uydurma ekipler; `web_demo/build.py` üretir).
+
 ## Sistemler
 
 | sistem | tür | açıklama |
@@ -411,7 +413,7 @@ Notlar:
 ## TÜBİTAK 2204-A raporu
 
 `tubitak/2204A_proje_raporu_TASLAK.docx`, resmî 2026-2027 proje yazma şablonuna yazılmış taslaktır.
-20 sayfaya sığmayan ek deneyler `tubitak/2204A_ek_belge_TASLAK.docx` dosyasındadır (E1–E20, 12 sayfa; başvuruda EK BELGELER
+20 sayfaya sığmayan ek deneyler `tubitak/2204A_ek_belge_TASLAK.docx` dosyasındadır (E1–E21, 14 sayfa; başvuruda EK BELGELER
 bölümüne yüklenir). Rapor Word'de tam 20 sayfadır ve sayfa 20'de yaklaşık dört satır boşluk kalır: yeni metin eklersen
 taşar, önce Ek Belge'ye taşı.
 `python tubitak/build_report.py` taslağı sonuç dosyalarından yeniden üretir; bütün sayılar `results/` klasöründen okunur.
@@ -421,9 +423,9 @@ Resmî şablon, rehber, çağrı metni ve ön değerlendirme ölçütleri `tubit
 Taslak bir iskelettir. Çağrı metnine göre proje, öğrencinin kendi bilgi ve becerisiyle yapılmış olmalıdır.
 Değerlendirme formuna göre çalışmanın proje ekibince geliştirilmediği anlaşılırsa proje elenir.
 Metni kendi cümlelerinle yeniden yaz, kodları kendin çalıştır.
-Yapay Zekâ Araçları Kullanım Beyanı `build_report.py` içinde, bugünkü duruma göre dürüstçe doldurulmuştur
-(ÜYZ payı %90'ın üzerinde, metin henüz öğrencinin cümleleriyle yeniden yazılmadı). Metni yeniden yazdıkça ya da deneyleri
-kendin çalıştırdıkça beyanı da güncelle; jüriye söylediğinle beyan aynı olmalı.
+Yapay Zekâ Araçları Kullanım Beyanı `build_report.py` içindedir: kodun, tabloların ve metin taslağının büyük bölümü ÜYZ ile
+üretildi; öğrencinin yaptıkları "İnsan müdahalesi" kısmında yazar. Bunlar değişirse beyanı da güncelle; jüriye söylediğinle
+beyan aynı olmalı.
 
 ## Sonraki adımlar
 
