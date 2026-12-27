@@ -30,3 +30,6 @@ tubitak/*.docx
 tubitak/*_onizleme.pdf
 tubitak/kaynak/
 tubitak/juri_hazirlik.md
+
+# Built public demo and its Vercel link (rebuild with web_demo/build.py)
+web_demo/site/
